@@ -56,7 +56,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
 @MainActor
 final class PetController {
-    private let windowSize = NSSize(width: 106, height: 104)
+    private let windowSize = NSSize(width: 53, height: 52)
     private let petView: SpritePetView
     private let window: NSWindow
     private var timer: Timer?
@@ -284,7 +284,7 @@ final class SpritePetView: NSView {
 
         if let frame = image(row: animation.row, column: frameIndex) {
             frame.draw(
-                in: NSRect(x: 13, y: 10, width: 80, height: 87),
+                in: NSRect(x: 6.5, y: 5, width: 40, height: 43.5),
                 from: .zero,
                 operation: .sourceOver,
                 fraction: 1,
