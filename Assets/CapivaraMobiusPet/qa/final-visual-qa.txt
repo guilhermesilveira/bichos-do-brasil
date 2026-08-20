@@ -1,0 +1,6 @@
+visual_qa=pass
+qa_note=Consistent cute capybara identity, Möbius glasses, palette, silhouette, proportions, row semantics, motion, and clean edges across rows 0-8 and v2 directions; no clipping, seams, reversal, scale pop, forbidden effects, or inert idle observed.
+direction_semantics=000 pass; 022.5 warning subtle right bias; 045 pass; 067.5 pass; 090 pass; 112.5 pass; 135 pass; 157.5 warning restrained right bias; 180 pass; 202.5 warning restrained left bias; 225 pass; 247.5 warning modest vertical cue; 270 pass; 292.5 pass; 315 pass; 337.5 warning restrained left bias
+review_warnings=Accepted subtle intermediate cues at 022.5, 157.5, 202.5, 247.5, and 337.5; blind validation remains ok.
+repair_rows=none
+repair_notes=none

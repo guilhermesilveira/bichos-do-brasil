@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "directions": [
+    {"direction":"000","expected":"up","verdict":"pass","observed":"frontal face with clearly raised pupils and lifted snout","reason":"vertical up cue is unmistakable and body remains anchored"},
+    {"direction":"022.5","expected":"up-right","verdict":"warning","observed":"strong up cue with a subtle screen-right face bias","reason":"horizontal cue is intentionally small at the first intermediate step"},
+    {"direction":"045","expected":"up-right","verdict":"pass","observed":"raised pupil plus right-shifted snout and cheek","reason":"both axes are visible"},
+    {"direction":"067.5","expected":"up-right","verdict":"pass","observed":"right-facing profile retaining a high pupil","reason":"both axes are visible"},
+    {"direction":"090","expected":"right","verdict":"pass","observed":"nose tip and visible eye point screen-right","reason":"right cardinal is unmistakable"},
+    {"direction":"112.5","expected":"down-right","verdict":"pass","observed":"screen-right profile with pupil and snout beginning to lower","reason":"both axes are visible"},
+    {"direction":"135","expected":"down-right","verdict":"pass","observed":"rightward cheek and snout with clearly lowered gaze","reason":"both axes are visible"},
+    {"direction":"157.5","expected":"down-right","verdict":"warning","observed":"near-frontal down pose with a restrained right bias","reason":"horizontal axis is subtle to preserve the smooth approach to 180"},
+    {"direction":"180","expected":"down","verdict":"pass","observed":"frontal face with low pupils, tucked chin, and visible crown","reason":"down cardinal is unmistakable"},
+    {"direction":"202.5","expected":"down-left","verdict":"warning","observed":"near-frontal down pose with a restrained left bias","reason":"horizontal axis is subtle immediately after 180"},
+    {"direction":"225","expected":"down-left","verdict":"pass","observed":"left-shifted muzzle and lowered visible pupil","reason":"both axes are visible"},
+    {"direction":"247.5","expected":"down-left","verdict":"warning","observed":"clear left profile with a modest lowered eye cue","reason":"vertical cue is subtle but labeled loop remains continuous"},
+    {"direction":"270","expected":"left","verdict":"pass","observed":"nose tip and visible eye point screen-left","reason":"left cardinal is unmistakable"},
+    {"direction":"292.5","expected":"up-left","verdict":"pass","observed":"left profile with pupil beginning to rise","reason":"both axes are visible"},
+    {"direction":"315","expected":"up-left","verdict":"pass","observed":"left-facing cheek and clearly raised pupil","reason":"both axes are visible"},
+    {"direction":"337.5","expected":"up-left","verdict":"warning","observed":"near-frontal up pose with a restrained left bias","reason":"horizontal cue is intentionally small before returning to 000"}
+  ],
+  "continuity_review": "Metric outliers were inspected in the normal-size ordered sheet. The clockwise head turn remains coherent; no wrong cardinal, wrong quadrant, broken attachment, clipping, or visible reversal remains."
+}

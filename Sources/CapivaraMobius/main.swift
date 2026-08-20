@@ -56,22 +56,21 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
 @MainActor
 final class PetController {
-    private let windowSize = NSSize(width: 270, height: 210)
-    private let petView: PetView
+    private let windowSize = NSSize(width: 106, height: 104)
+    private let petView: SpritePetView
     private let window: NSWindow
     private var timer: Timer?
     private var position = CGPoint.zero
     private var lastTick = ProcessInfo.processInfo.systemUptime
     private var wasMoving = false
     private var lastGreeting = 0.0
+
     var isPaused = false {
-        didSet {
-            petView.showMessage(isPaused ? "pausa para pensar…" : "vamos! ∞", hearts: false)
-        }
+        didSet { petView.setPaused(isPaused) }
     }
 
     init() {
-        petView = PetView(frame: NSRect(origin: .zero, size: windowSize))
+        petView = SpritePetView(frame: NSRect(origin: .zero, size: windowSize))
         window = NSWindow(
             contentRect: NSRect(origin: .zero, size: windowSize),
             styleMask: [.borderless],
@@ -96,7 +95,6 @@ final class PetController {
         position = CGPoint(x: frame.midX, y: frame.midY)
         placeWindow()
         window.orderFrontRegardless()
-        petView.showMessage("oi, humano.", hearts: false)
 
         let timer = Timer(timeInterval: 1.0 / 60.0, target: self, selector: #selector(tick), userInfo: nil, repeats: true)
         RunLoop.main.add(timer, forMode: .common)
@@ -106,14 +104,13 @@ final class PetController {
     func callToCursor() {
         isPaused = false
         let mouse = NSEvent.mouseLocation
-        position = CGPoint(x: mouse.x - 310, y: mouse.y - 80)
-        petView.showMessage("já vou!", hearts: false)
+        position = CGPoint(x: mouse.x - 180, y: mouse.y - 38)
+        petView.play(.jumping, for: 0.75)
         window.orderFrontRegardless()
     }
 
     func giveAffection() {
-        let messages = ["q.e.d. ♥", "carinho²", "hipótese confirmada!", "teorema do cafuné"]
-        petView.showMessage(messages.randomElement() ?? "∞ vezes obrigada!", hearts: true)
+        petView.play(.waving, for: 1.8, hearts: true)
     }
 
     @objc private func tick() {
@@ -125,11 +122,11 @@ final class PetController {
         let dx = mouse.x - position.x
         let dy = mouse.y - position.y
         let distance = hypot(dx, dy)
-        let stopDistance: CGFloat = 105
+        let stopDistance: CGFloat = 58
         var speed: CGFloat = 0
 
         if !isPaused && distance > stopDistance {
-            speed = min(720, max(135, (distance - stopDistance) * 3.1))
+            speed = min(560, max(105, (distance - stopDistance) * 3.5))
             let step = min(distance - stopDistance, speed * delta)
             position.x += dx / distance * step
             position.y += dy / distance * step
@@ -141,14 +138,14 @@ final class PetController {
         let moving = speed > 1
         petView.update(
             elapsed: delta,
-            horizontalDirection: dx < 0 ? -1 : 1,
+            direction: dx < 0 ? .left : .right,
             speed: speed,
             moving: moving
         )
 
-        if wasMoving && !moving && now - lastGreeting > 6 {
+        if wasMoving && !moving && now - lastGreeting > 7 {
             lastGreeting = now
-            petView.showMessage("q.e.d. ♥", hearts: true)
+            petView.play(.waving, for: 1.25, hearts: true)
         }
         wasMoving = moving
     }
@@ -173,175 +170,173 @@ final class PetController {
     }
 }
 
+enum LookDirection {
+    case left
+    case right
+}
+
+enum PetAnimation {
+    case idle
+    case runningRight
+    case runningLeft
+    case waving
+    case jumping
+    case waiting
+
+    var row: Int {
+        switch self {
+        case .idle: 0
+        case .runningRight: 1
+        case .runningLeft: 2
+        case .waving: 3
+        case .jumping: 4
+        case .waiting: 6
+        }
+    }
+
+    var frameCount: Int {
+        switch self {
+        case .idle, .waiting: 6
+        case .runningRight, .runningLeft: 8
+        case .waving: 4
+        case .jumping: 5
+        }
+    }
+
+    var framesPerSecond: Double {
+        switch self {
+        case .idle: 3.2
+        case .runningRight, .runningLeft: 11.5
+        case .waving: 5.5
+        case .jumping: 7
+        case .waiting: 3.5
+        }
+    }
+}
+
 @MainActor
-final class PetView: NSView {
+final class SpritePetView: NSView {
+    private let cellSize = CGSize(width: 192, height: 208)
+    private var atlas: CGImage?
+    private var cachedFrames: [String: NSImage] = [:]
+    private var animation: PetAnimation = .idle
     private var animationTime = 0.0
-    private var direction: CGFloat = 1
-    private var speed: CGFloat = 0
-    private var moving = false
-    private var message = ""
-    private var messageUntil = 0.0
+    private var temporaryAnimation: PetAnimation?
+    private var temporaryUntil = 0.0
     private var heartsUntil = 0.0
+    private var isPaused = false
 
     override var isFlipped: Bool { true }
 
-    func update(elapsed: TimeInterval, horizontalDirection: CGFloat, speed: CGFloat, moving: Bool) {
-        animationTime += elapsed
-        if abs(horizontalDirection) > 0.1 { direction = horizontalDirection }
-        self.speed = speed
-        self.moving = moving
+    override init(frame frameRect: NSRect) {
+        super.init(frame: frameRect)
+        loadAtlas()
+    }
+
+    required init?(coder: NSCoder) {
+        super.init(coder: coder)
+        loadAtlas()
+    }
+
+    func update(elapsed: TimeInterval, direction: LookDirection, speed: CGFloat, moving: Bool) {
+        let now = ProcessInfo.processInfo.systemUptime
+        let next: PetAnimation
+
+        if let temporaryAnimation, now < temporaryUntil {
+            next = temporaryAnimation
+        } else {
+            temporaryAnimation = nil
+            if isPaused {
+                next = .waiting
+            } else if moving {
+                next = direction == .left ? .runningLeft : .runningRight
+            } else {
+                next = .idle
+            }
+        }
+
+        if next.row != animation.row {
+            animation = next
+            animationTime = 0
+        } else {
+            animationTime += elapsed
+        }
         needsDisplay = true
     }
 
-    func showMessage(_ text: String, hearts: Bool) {
-        message = text
-        messageUntil = ProcessInfo.processInfo.systemUptime + 2.6
-        if hearts { heartsUntil = ProcessInfo.processInfo.systemUptime + 1.2 }
+    func setPaused(_ paused: Bool) {
+        isPaused = paused
+        animationTime = 0
+        needsDisplay = true
+    }
+
+    func play(_ animation: PetAnimation, for duration: TimeInterval, hearts: Bool = false) {
+        temporaryAnimation = animation
+        temporaryUntil = ProcessInfo.processInfo.systemUptime + duration
+        animationTime = 0
+        if hearts { heartsUntil = ProcessInfo.processInfo.systemUptime + 1.05 }
         needsDisplay = true
     }
 
     override func draw(_ dirtyRect: NSRect) {
         super.draw(dirtyRect)
-        guard let context = NSGraphicsContext.current?.cgContext else { return }
+        let frameIndex = Int(animationTime * animation.framesPerSecond) % animation.frameCount
 
-        let phase = animationTime * (moving ? (speed > 420 ? 14 : 9) : 2)
-        let bounce = moving ? sin(phase) * (speed > 420 ? 6 : 4) : sin(phase) * 1.2
-
-        context.saveGState()
-        context.translateBy(x: bounds.midX, y: 16 + bounce)
-        context.scaleBy(x: direction, y: 1)
-        context.translateBy(x: -bounds.midX, y: 0)
-        drawCapybara(phase: phase)
-        context.restoreGState()
-
-        drawMessage()
+        if let frame = image(row: animation.row, column: frameIndex) {
+            frame.draw(
+                in: NSRect(x: 13, y: 10, width: 80, height: 87),
+                from: .zero,
+                operation: .sourceOver,
+                fraction: 1,
+                respectFlipped: true,
+                hints: [.interpolation: NSImageInterpolation.high]
+            )
+        }
         drawHearts()
     }
 
-    private func drawCapybara(phase: Double) {
-        let dark = NSColor(red: 0.25, green: 0.15, blue: 0.11, alpha: 1)
-        let brown = NSColor(red: 0.58, green: 0.34, blue: 0.22, alpha: 1)
-        let lightBrown = NSColor(red: 0.72, green: 0.45, blue: 0.30, alpha: 1)
-        let lime = NSColor(red: 0.80, green: 1.00, blue: 0.30, alpha: 1)
-
-        NSColor.black.withAlphaComponent(0.16).setFill()
-        NSBezierPath(ovalIn: NSRect(x: 34, y: 162, width: 205, height: 27)).fill()
-
-        let legSwing = moving ? CGFloat(sin(phase)) * 8 : 0
-        drawLeg(x: 54, y: 133, angle: legSwing, dark: dark)
-        drawLeg(x: 100, y: 136, angle: -legSwing, dark: dark)
-        drawLeg(x: 151, y: 136, angle: legSwing, dark: dark)
-        drawLeg(x: 197, y: 132, angle: -legSwing, dark: dark)
-
-        fillStroke(NSBezierPath(roundedRect: NSRect(x: 28, y: 73, width: 185, height: 94), xRadius: 43, yRadius: 43), fill: brown, stroke: dark, width: 3)
-
-        drawEar(NSRect(x: 151, y: 45, width: 32, height: 35), angle: -13, brown: brown, dark: dark)
-        drawEar(NSRect(x: 211, y: 42, width: 31, height: 35), angle: 15, brown: brown, dark: dark)
-
-        fillStroke(NSBezierPath(roundedRect: NSRect(x: 143, y: 57, width: 112, height: 105), xRadius: 48, yRadius: 48), fill: brown, stroke: dark, width: 3)
-        fillStroke(NSBezierPath(roundedRect: NSRect(x: 192, y: 105, width: 67, height: 49), xRadius: 23, yRadius: 23), fill: lightBrown, stroke: dark, width: 3)
-
-        dark.setFill()
-        NSBezierPath(ovalIn: NSRect(x: 229, y: 115, width: 21, height: 15)).fill()
-
-        let blink = fmod(animationTime, 4.3) > 4.12
-        dark.setStroke()
-        dark.setFill()
-        if blink {
-            let leftEye = NSBezierPath(); leftEye.move(to: NSPoint(x: 166, y: 100)); leftEye.line(to: NSPoint(x: 174, y: 100)); leftEye.lineWidth = 2; leftEye.stroke()
-            let rightEye = NSBezierPath(); rightEye.move(to: NSPoint(x: 205, y: 99)); rightEye.line(to: NSPoint(x: 213, y: 99)); rightEye.lineWidth = 2; rightEye.stroke()
-        } else {
-            NSBezierPath(ovalIn: NSRect(x: 168, y: 95, width: 7, height: 10)).fill()
-            NSBezierPath(ovalIn: NSRect(x: 207, y: 94, width: 7, height: 10)).fill()
+    private func loadAtlas() {
+        guard let path = Bundle.main.path(forResource: "CapivaraMobius", ofType: "png"),
+              let image = NSImage(contentsOfFile: path),
+              let source = image.cgImage(forProposedRect: nil, context: nil, hints: nil) else {
+            return
         }
-
-        let smile = NSBezierPath()
-        smile.move(to: NSPoint(x: 225, y: 141))
-        smile.curve(to: NSPoint(x: 245, y: 138), controlPoint1: NSPoint(x: 232, y: 147), controlPoint2: NSPoint(x: 240, y: 145))
-        smile.lineWidth = 2
-        smile.stroke()
-
-        drawMobiusGlasses(dark: dark, lime: lime)
-
-        dark.withAlphaComponent(0.35).setStroke()
-        let furOne = NSBezierPath(); furOne.move(to: NSPoint(x: 70, y: 105)); furOne.curve(to: NSPoint(x: 96, y: 102), controlPoint1: NSPoint(x: 80, y: 99), controlPoint2: NSPoint(x: 88, y: 99)); furOne.lineWidth = 2; furOne.stroke()
-        let furTwo = NSBezierPath(); furTwo.move(to: NSPoint(x: 91, y: 132)); furTwo.curve(to: NSPoint(x: 117, y: 135), controlPoint1: NSPoint(x: 100, y: 137), controlPoint2: NSPoint(x: 108, y: 138)); furTwo.lineWidth = 2; furTwo.stroke()
+        atlas = source
     }
 
-    private func drawLeg(x: CGFloat, y: CGFloat, angle: CGFloat, dark: NSColor) {
-        NSGraphicsContext.saveGraphicsState()
-        let transform = NSAffineTransform()
-        transform.translateX(by: x + 15, yBy: y)
-        transform.rotate(byDegrees: angle)
-        transform.translateX(by: -(x + 15), yBy: -y)
-        transform.concat()
-        dark.setFill()
-        NSBezierPath(roundedRect: NSRect(x: x, y: y, width: 31, height: 43), xRadius: 12, yRadius: 12).fill()
-        NSBezierPath(roundedRect: NSRect(x: x + 2, y: y + 33, width: 36, height: 13), xRadius: 7, yRadius: 7).fill()
-        NSGraphicsContext.restoreGraphicsState()
-    }
+    private func image(row: Int, column: Int) -> NSImage? {
+        let key = "\(row)-\(column)"
+        if let cached = cachedFrames[key] { return cached }
+        guard let atlas else { return nil }
 
-    private func drawEar(_ rect: NSRect, angle: CGFloat, brown: NSColor, dark: NSColor) {
-        NSGraphicsContext.saveGraphicsState()
-        let transform = NSAffineTransform()
-        transform.translateX(by: rect.midX, yBy: rect.midY)
-        transform.rotate(byDegrees: angle)
-        transform.translateX(by: -rect.midX, yBy: -rect.midY)
-        transform.concat()
-        fillStroke(NSBezierPath(ovalIn: rect), fill: brown, stroke: dark, width: 3)
-        dark.withAlphaComponent(0.52).setFill()
-        NSBezierPath(ovalIn: rect.insetBy(dx: 8, dy: 8)).fill()
-        NSGraphicsContext.restoreGraphicsState()
-    }
-
-    private func drawMobiusGlasses(dark: NSColor, lime: NSColor) {
-        let path = NSBezierPath()
-        path.move(to: NSPoint(x: 154, y: 90))
-        path.curve(to: NSPoint(x: 188, y: 90), controlPoint1: NSPoint(x: 160, y: 70), controlPoint2: NSPoint(x: 181, y: 70))
-        path.curve(to: NSPoint(x: 222, y: 90), controlPoint1: NSPoint(x: 196, y: 110), controlPoint2: NSPoint(x: 216, y: 110))
-        path.curve(to: NSPoint(x: 188, y: 90), controlPoint1: NSPoint(x: 216, y: 70), controlPoint2: NSPoint(x: 196, y: 70))
-        path.curve(to: NSPoint(x: 154, y: 90), controlPoint1: NSPoint(x: 181, y: 110), controlPoint2: NSPoint(x: 160, y: 110))
-        path.lineCapStyle = .round
-        dark.setStroke(); path.lineWidth = 8; path.stroke()
-        lime.setStroke(); path.lineWidth = 4; path.stroke()
-
-        dark.setStroke()
-        let twist = NSBezierPath(); twist.move(to: NSPoint(x: 184, y: 83)); twist.line(to: NSPoint(x: 193, y: 97)); twist.lineWidth = 2; twist.stroke()
-    }
-
-    private func drawMessage() {
-        guard ProcessInfo.processInfo.systemUptime < messageUntil else { return }
-        let attributes: [NSAttributedString.Key: Any] = [
-            .font: NSFont.monospacedSystemFont(ofSize: 12, weight: .semibold),
-            .foregroundColor: NSColor(red: 0.15, green: 0.20, blue: 0.16, alpha: 1),
-        ]
-        let text = NSAttributedString(string: message, attributes: attributes)
-        let textSize = text.size()
-        let bubble = NSRect(x: bounds.midX - textSize.width / 2 - 11, y: 2, width: textSize.width + 22, height: 29)
-        fillStroke(
-            NSBezierPath(roundedRect: bubble, xRadius: 12, yRadius: 12),
-            fill: NSColor(red: 1, green: 0.98, blue: 0.90, alpha: 0.96),
-            stroke: NSColor(red: 0.15, green: 0.20, blue: 0.16, alpha: 1),
-            width: 2
+        let rect = CGRect(
+            x: CGFloat(column) * cellSize.width,
+            y: CGFloat(row) * cellSize.height,
+            width: cellSize.width,
+            height: cellSize.height
         )
-        text.draw(at: NSPoint(x: bubble.minX + 11, y: bubble.minY + 7))
+        guard let crop = atlas.cropping(to: rect) else { return nil }
+        let frame = NSImage(cgImage: crop, size: NSSize(width: cellSize.width, height: cellSize.height))
+        cachedFrames[key] = frame
+        return frame
     }
 
     private func drawHearts() {
         let now = ProcessInfo.processInfo.systemUptime
         guard now < heartsUntil else { return }
-        let progress = CGFloat(1.2 - (heartsUntil - now)) / 1.2
-        let color = NSColor(red: 0.86, green: 0.28, blue: 0.34, alpha: max(0, 1 - progress))
-        let attributes: [NSAttributedString.Key: Any] = [.font: NSFont.systemFont(ofSize: 18), .foregroundColor: color]
-        for (index, offset) in [-34.0, 0.0, 34.0].enumerated() {
-            let rise = progress * CGFloat(44 + index * 9)
-            NSAttributedString(string: "♥", attributes: attributes).draw(at: NSPoint(x: bounds.midX + offset - 7, y: 56 - rise))
-        }
-    }
+        let progress = CGFloat(1.05 - (heartsUntil - now)) / 1.05
+        let color = NSColor(red: 0.91, green: 0.34, blue: 0.39, alpha: max(0, 1 - progress))
+        let attributes: [NSAttributedString.Key: Any] = [
+            .font: NSFont.systemFont(ofSize: 12, weight: .bold),
+            .foregroundColor: color,
+        ]
 
-    private func fillStroke(_ path: NSBezierPath, fill: NSColor, stroke: NSColor, width: CGFloat) {
-        fill.setFill(); path.fill()
-        stroke.setStroke(); path.lineWidth = width; path.stroke()
+        for (index, offset) in [-16.0, 1.0, 17.0].enumerated() {
+            let rise = progress * CGFloat(22 + index * 5)
+            NSAttributedString(string: "♥", attributes: attributes).draw(
+                at: NSPoint(x: bounds.midX + offset - 5, y: 17 - rise)
+            )
+        }
     }
 }
 

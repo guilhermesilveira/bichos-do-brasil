@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/CapivaraMobiusPet",
+  "spritesheet": "Assets/CapivaraMobiusPet/final/spritesheet-extended.webp",
+  "validation": "Assets/CapivaraMobiusPet/final/validation-extended.json",
+  "chroma_despill": "Assets/CapivaraMobiusPet/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/CapivaraMobiusPet/qa/contact-sheet-extended.png",
+  "direction_sheet": "Assets/CapivaraMobiusPet/qa/look-directions.png",
+  "direction_semantics": "Assets/CapivaraMobiusPet/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/CapivaraMobiusPet/qa/direction-blind-validation.json",
+  "blind_review_resolution": "Assets/CapivaraMobiusPet/qa/blind-review-resolution.json",
+  "continuity": "Assets/CapivaraMobiusPet/qa/look-continuity.json",
+  "review": "Assets/CapivaraMobiusPet/qa/review.json",
+  "package": ".codex/pets/capivara-m-bius"
+}
