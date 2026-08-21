@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import type { CSSProperties } from 'react';
 import { env } from 'cloudflare:workers';
 import { chatGPTSignInPath, chatGPTSignOutPath, getChatGPTUser } from '@/app/chatgpt-auth';
@@ -63,10 +62,12 @@ export default function Home() {
             corre até o mouse e faz companhia sem atrapalhar.
           </p>
           <div className="hero-actions">
-            <Link className="button button-primary" href="/download/app">
+            {/* Downloads intentionally use a full navigation so auth redirects are never prefetched. */}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+            <a className="button button-primary" href="/download/app">
               Baixar o aplicativo
               <span aria-hidden="true">↓</span>
-            </Link>
+            </a>
             <span className="system-note">Beta para macOS 13+ em Macs Apple Silicon</span>
           </div>
           <p className="login-note">O site é aberto para todo mundo. Para baixar, você entra com sua conta; registramos seu e-mail e o item baixado apenas para contar os downloads.</p>
@@ -106,14 +107,14 @@ export default function Home() {
               <p className="pet-animal">{pet.animal}</p>
               <h3>{pet.name}</h3>
               <p className="math-topic"><span aria-hidden="true">∿</span> {pet.topic}</p>
-              <Link
+              <a
                 className="download-link"
                 href={`/download/${pet.id}`}
                 aria-label={`Baixar o arquivo da ${pet.name}`}
               >
                 Escolher {pet.name}
                 <span aria-hidden="true">↓</span>
-              </Link>
+              </a>
             </div>
           </article>
         ))}

@@ -1,5 +1,4 @@
 import { env } from 'cloudflare:workers';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { requireChatGPTUser } from '@/app/chatgpt-auth';
 
@@ -46,7 +45,8 @@ export default async function DownloadAdminPage() {
 
   return (
     <main className="admin-page">
-      <Link className="admin-back" href="/">← Bichos do Brasil</Link>
+      {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+      <a className="admin-back" href="/">← Bichos do Brasil</a>
       <p className="eyebrow">Painel privado</p>
       <h1>Downloads</h1>
 
