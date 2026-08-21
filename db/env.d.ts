@@ -4,7 +4,6 @@ declare module 'cloudflare:workers' {
       DB: D1Database;
       DOWNLOADS: R2Bucket;
       DOWNLOAD_ADMIN_EMAIL: string;
-      SEED_DOWNLOAD_TOKEN?: string;
     }
   }
 }
