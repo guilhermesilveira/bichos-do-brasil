@@ -3,7 +3,7 @@ declare module 'cloudflare:workers' {
     interface Env {
       DB: D1Database;
       DOWNLOADS: R2Bucket;
-      DOWNLOAD_ADMIN_USER_ID: string;
+      DOWNLOAD_ADMIN_EMAIL: string;
     }
   }
 }

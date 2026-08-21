@@ -20,7 +20,10 @@ function formatDate(value: number) {
 
 export default async function DownloadAdminPage() {
   const user = await requireChatGPTUser('/admin/downloads');
-  if (!env.DOWNLOAD_ADMIN_USER_ID || user.id !== env.DOWNLOAD_ADMIN_USER_ID) notFound();
+  if (
+    !env.DOWNLOAD_ADMIN_EMAIL
+    || user.email.toLowerCase() !== env.DOWNLOAD_ADMIN_EMAIL.toLowerCase()
+  ) notFound();
 
   const [summaryResult, itemsResult, peopleResult, eventsResult] = await Promise.all([
     env.DB.prepare(
