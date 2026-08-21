@@ -1,3 +1,5 @@
+import { pets } from '@/app/pet-catalog';
+
 export type DownloadItem = {
   id: string;
   kind: 'app' | 'pet';
@@ -5,20 +7,6 @@ export type DownloadItem = {
   storageKey: string;
   contentType: string;
 };
-
-const petIds = [
-  'mobivara',
-  'oncara',
-  'tartaruna',
-  'caramelo',
-  'micolume',
-  'tucanto',
-  'sabiare',
-  'jacaracu',
-  'maracaja',
-  'canastron',
-  'serelepe',
-];
 
 const items: DownloadItem[] = [
   {
@@ -28,11 +16,11 @@ const items: DownloadItem[] = [
     storageKey: 'downloads/bichos-do-brasil-macos.pkg',
     contentType: 'application/octet-stream',
   },
-  ...petIds.map((id) => ({
-    id,
+  ...pets.map((pet) => ({
+    id: pet.id,
     kind: 'pet' as const,
-    filename: `${id}.bichinho`,
-    storageKey: `bichinhos/${id}.bichinho`,
+    filename: `${pet.id}.bichinho`,
+    storageKey: `bichinhos/${pet.id}.bichinho`,
     contentType: 'application/x-bichinho',
   })),
 ];

@@ -1,4 +1,4 @@
-import { index, integer, sqliteTable, text } from 'drizzle-orm/sqlite-core';
+import { index, integer, primaryKey, sqliteTable, text, uniqueIndex } from 'drizzle-orm/sqlite-core';
 
 export const downloadEvents = sqliteTable(
   'download_events',
@@ -16,4 +16,46 @@ export const downloadEvents = sqliteTable(
     index('download_events_item_id_idx').on(table.itemId),
     index('download_events_downloaded_at_idx').on(table.downloadedAt),
   ],
+);
+
+export const collectionUsers = sqliteTable('collection_users', {
+  userId: text('user_id').primaryKey(),
+  email: text('email').notNull(),
+  firstSeenAt: integer('first_seen_at', { mode: 'timestamp_ms' }).notNull(),
+  lastSeenAt: integer('last_seen_at', { mode: 'timestamp_ms' }).notNull(),
+});
+
+export const dailyBoosters = sqliteTable(
+  'daily_boosters',
+  {
+    id: text('id').primaryKey(),
+    userId: text('user_id').notNull(),
+    boosterDate: text('booster_date').notNull(),
+    openedAt: integer('opened_at', { mode: 'timestamp_ms' }).notNull(),
+    chosenPetId: text('chosen_pet_id'),
+    chosenAt: integer('chosen_at', { mode: 'timestamp_ms' }),
+  },
+  (table) => [uniqueIndex('daily_boosters_user_date_idx').on(table.userId, table.boosterDate)],
+);
+
+export const boosterCards = sqliteTable(
+  'booster_cards',
+  {
+    boosterId: text('booster_id').notNull(),
+    slot: integer('slot').notNull(),
+    petId: text('pet_id').notNull(),
+    rarity: text('rarity', { enum: ['common', 'uncommon', 'rare'] }).notNull(),
+  },
+  (table) => [primaryKey({ columns: [table.boosterId, table.slot] })],
+);
+
+export const userPets = sqliteTable(
+  'user_pets',
+  {
+    userId: text('user_id').notNull(),
+    petId: text('pet_id').notNull(),
+    acquiredAt: integer('acquired_at', { mode: 'timestamp_ms' }).notNull(),
+    sourceBoosterId: text('source_booster_id'),
+  },
+  (table) => [primaryKey({ columns: [table.userId, table.petId] })],
 );

@@ -1,5 +1,6 @@
 import { env } from 'cloudflare:workers';
 import { getChatGPTUser } from '@/app/chatgpt-auth';
+import { touchCollectionUser, userCanDownloadPet } from '@/app/collection-store';
 import { getDownloadItem } from '@/app/download-catalog';
 
 export const dynamic = 'force-dynamic';
@@ -14,6 +15,14 @@ export async function GET(_request: Request, { params }: { params: Promise<{ ite
   const item = getDownloadItem(itemId);
   if (!item) {
     return Response.json({ error: 'Download não encontrado.' }, { status: 404 });
+  }
+
+  await touchCollectionUser(user);
+  if (item.kind === 'pet' && !(await userCanDownloadPet(user.id, item.id))) {
+    return Response.json(
+      { error: 'Este bichinho ainda não faz parte da sua coleção.' },
+      { status: 403 },
+    );
   }
 
   const object = await env.DOWNLOADS.get(item.storageKey);

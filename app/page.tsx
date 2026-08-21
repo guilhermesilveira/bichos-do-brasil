@@ -1,20 +1,7 @@
 import Image from 'next/image';
 import type { CSSProperties } from 'react';
 import { chatGPTSignInPath, chatGPTSignOutPath, getChatGPTUser } from '@/app/chatgpt-auth';
-
-const pets = [
-  { id: 'mobivara', name: 'Mobivara', animal: 'Capivara', topic: 'Fita de Möbius', image: '/pets/mobivara.png', featured: true },
-  { id: 'oncara', name: 'Onçara', animal: 'Onça-pintada', topic: 'Teoria dos grafos', image: '/pets/oncara.png' },
-  { id: 'tartaruna', name: 'Tartaruna', animal: 'Tartaruga-da-amazônia', topic: 'Espiral logarítmica', image: '/pets/tartaruna.png' },
-  { id: 'caramelo', name: 'Caramelo', animal: 'Cachorro caramelo', topic: 'Simetria radial', image: '/pets/caramelo.png' },
-  { id: 'micolume', name: 'Micolume', animal: 'Mico-leão-dourado', topic: 'Fractais', image: '/pets/micolume.png' },
-  { id: 'tucanto', name: 'Tucanto', animal: 'Tucano-toco', topic: 'Geometria esférica', image: '/pets/tucanto.png' },
-  { id: 'sabiare', name: 'Sabiaré', animal: 'Sabiá-laranjeira', topic: 'Ondas senoidais', image: '/pets/sabiare.png' },
-  { id: 'jacaracu', name: 'Jacaraçu', animal: 'Jacaré-açu', topic: 'Tesselações', image: '/pets/jacaracu.png' },
-  { id: 'maracaja', name: 'Maracajá', animal: 'Gato-maracajá', topic: 'Aritmética modular', image: '/pets/maracaja.png' },
-  { id: 'canastron', name: 'Canastron', animal: 'Tatu-canastra', topic: 'Poliedros', image: '/pets/canastron.png' },
-  { id: 'serelepe', name: 'Serelepe', animal: 'Caxinguelê', topic: 'Sequência de Fibonacci', image: '/pets/serelepe.png' },
-];
+import { pets, rarityLabels } from '@/app/pet-catalog';
 
 export const dynamic = 'force-dynamic';
 
@@ -32,6 +19,7 @@ export default async function Home() {
           <a className="header-link" href="#bichinhos">Conheça a turma</a>
           {user ? (
             <div className="account-actions">
+              <a className="account-link" href="/minha-colecao">Minha coleção</a>
               <span className="account-email">{user.email}</span>
               <a className="account-link" href={chatGPTSignOutPath('/')}>Sair</a>
             </div>
@@ -56,10 +44,14 @@ export default async function Home() {
               {user ? 'Baixar o instalador' : 'Entrar para baixar'}
               <span aria-hidden="true">↓</span>
             </a>
+            <a className="button button-collection" href="/minha-colecao">
+              {user ? 'Abrir meu booster' : 'Entrar e ganhar booster'}
+              <span aria-hidden="true">✦</span>
+            </a>
             <span className="system-note">Instalador para macOS 13+ em Macs Apple Silicon</span>
           </div>
           <p className="login-note">
-            O site é público. O login com ChatGPT só é pedido no download para registrar quem baixou o aplicativo ou cada bichinho.
+            O site é público. Sua conta guarda a coleção, o booster diário e os personagens que você já pode baixar.
           </p>
         </div>
 
@@ -81,16 +73,18 @@ export default async function Home() {
       </section>
 
       <section className="gallery-intro" id="bichinhos">
-        <p className="eyebrow">Escolha seu companheiro</p>
-        <h2>Instale uma vez. Troque quando quiser.</h2>
-        <p>Abra um arquivo <strong>.bichinho</strong> e ele se torna o único animal do aplicativo.</p>
+        <p className="eyebrow">Coleção 01 · Fauna Matemática</p>
+        <h2>Dez encontros para colecionar.</h2>
+        <p>A Mobivara já é sua. Abra um booster por dia e escolha uma das três cartas reveladas.</p>
       </section>
 
       <section className="pet-gallery" aria-label="Bichinhos disponíveis">
         {pets.map((pet, index) => (
           <article className="pet-card" key={pet.id} style={{ '--card-index': index } as CSSProperties}>
             <div className="pet-card-art">
-              {pet.featured && <span className="featured-badge">Bichinho principal</span>}
+              <span className={`featured-badge rarity-badge-${pet.rarity}`}>
+                {rarityLabels[pet.rarity]}
+              </span>
               <Image src={pet.image} width={360} height={360} alt={pet.name} />
             </div>
             <div className="pet-card-copy">
@@ -99,11 +93,11 @@ export default async function Home() {
               <p className="math-topic"><span aria-hidden="true">∿</span> {pet.topic}</p>
               <a
                 className="download-link"
-                href={`/download/${pet.id}`}
-                aria-label={`Baixar o arquivo da ${pet.name}`}
+                href={pet.rarity === 'starter' ? `/download/${pet.id}` : '/minha-colecao'}
+                aria-label={pet.rarity === 'starter' ? `Baixar o arquivo da ${pet.name}` : `Ver ${pet.name} na coleção`}
               >
-                {user ? `Escolher ${pet.name}` : `Entrar e escolher ${pet.name}`}
-                <span aria-hidden="true">↓</span>
+                {pet.rarity === 'starter' ? `Baixar ${pet.name}` : 'Encontrar em um booster'}
+                <span aria-hidden="true">{pet.rarity === 'starter' ? '↓' : '✦'}</span>
               </a>
             </div>
           </article>
@@ -113,12 +107,12 @@ export default async function Home() {
       <section className="how-it-works">
         <div className="how-copy">
           <p className="eyebrow">É simples assim</p>
-          <h2>Um app. Toda a bicharada.</h2>
+          <h2>Um app. Uma coleção que cresce.</h2>
         </div>
         <ol className="steps">
           <li><span>1</span><p><strong>Baixe e instale o aplicativo uma vez.</strong> Ele já começa com a Mobivara.</p></li>
-          <li><span>2</span><p><strong>Baixe</strong> qualquer arquivo com a extensão <code>.bichinho</code>.</p></li>
-          <li><span>3</span><p><strong>Abra o arquivo.</strong> O aplicativo troca imediatamente para o animal escolhido.</p></li>
+          <li><span>2</span><p><strong>Abra um booster por dia.</strong> Ele sempre traz duas cartas comuns ou incomuns e uma rara.</p></li>
+          <li><span>3</span><p><strong>Escolha uma carta.</strong> Baixe o arquivo <code>.bichinho</code> e abra para ativar seu novo companheiro.</p></li>
         </ol>
       </section>
 
