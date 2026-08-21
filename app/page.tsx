@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import type { CSSProperties } from 'react';
 import { chatGPTSignInPath, chatGPTSignOutPath, getChatGPTUser } from '@/app/chatgpt-auth';
 
@@ -51,10 +50,12 @@ export default async function Home() {
             corre até o mouse e faz companhia sem atrapalhar.
           </p>
           <div className="hero-actions">
-            <Link className="button button-primary" href="/download/app" prefetch={false}>
+            {/* Download links use a full navigation so the browser receives the attachment response. */}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+            <a className="button button-primary" href="/download/app">
               {user ? 'Baixar o instalador' : 'Entrar para baixar'}
               <span aria-hidden="true">↓</span>
-            </Link>
+            </a>
             <span className="system-note">Instalador para macOS 13+ em Macs Apple Silicon</span>
           </div>
           <p className="login-note">
@@ -96,15 +97,14 @@ export default async function Home() {
               <p className="pet-animal">{pet.animal}</p>
               <h3>{pet.name}</h3>
               <p className="math-topic"><span aria-hidden="true">∿</span> {pet.topic}</p>
-              <Link
+              <a
                 className="download-link"
                 href={`/download/${pet.id}`}
-                prefetch={false}
                 aria-label={`Baixar o arquivo da ${pet.name}`}
               >
                 {user ? `Escolher ${pet.name}` : `Entrar e escolher ${pet.name}`}
                 <span aria-hidden="true">↓</span>
-              </Link>
+              </a>
             </div>
           </article>
         ))}
