@@ -1,7 +1,7 @@
 {
   "version": "6",
   "dialect": "sqlite",
-  "id": "8d1a9897-e703-41a8-a88c-cd34ec3524a2",
+  "id": "bd61613e-9816-4960-b1fc-358ce5d677c3",
   "prevId": "00000000-0000-0000-0000-000000000000",
   "tables": {
     "download_events": {
@@ -57,7 +57,29 @@
           "autoincrement": false
         }
       },
-      "indexes": {},
+      "indexes": {
+        "download_events_user_id_idx": {
+          "name": "download_events_user_id_idx",
+          "columns": [
+            "user_id"
+          ],
+          "isUnique": false
+        },
+        "download_events_item_id_idx": {
+          "name": "download_events_item_id_idx",
+          "columns": [
+            "item_id"
+          ],
+          "isUnique": false
+        },
+        "download_events_downloaded_at_idx": {
+          "name": "download_events_downloaded_at_idx",
+          "columns": [
+            "downloaded_at"
+          ],
+          "isUnique": false
+        }
+      },
       "foreignKeys": {},
       "compositePrimaryKeys": {},
       "uniqueConstraints": {},
