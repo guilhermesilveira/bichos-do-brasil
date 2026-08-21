@@ -1,9 +1,5 @@
 import Image from 'next/image';
 import type { CSSProperties } from 'react';
-import { env } from 'cloudflare:workers';
-import { chatGPTSignInPath, chatGPTSignOutPath, getChatGPTUser } from '@/app/chatgpt-auth';
-
-export const dynamic = 'force-dynamic';
 
 const pets = [
   { id: 'mobivara', name: 'Mobivara', animal: 'Capivara', topic: 'Fita de Möbius', image: '/pets/mobivara.png', featured: true },
@@ -19,26 +15,6 @@ const pets = [
   { id: 'serelepe', name: 'Serelepe', animal: 'Caxinguelê', topic: 'Sequência de Fibonacci', image: '/pets/serelepe.png' },
 ];
 
-async function AccountActions() {
-  const user = await getChatGPTUser();
-  if (!user) {
-    return <a className="account-link" href={chatGPTSignInPath('/')}>Entrar para baixar</a>;
-  }
-
-  const isAdmin = Boolean(
-    env.DOWNLOAD_ADMIN_EMAIL
-      && user.email.toLowerCase() === env.DOWNLOAD_ADMIN_EMAIL.toLowerCase(),
-  );
-
-  return (
-    <div className="account-actions">
-      {isAdmin && <a className="account-link" href="/admin/downloads">Ver downloads</a>}
-      <span className="account-email">{user.email}</span>
-      <a className="account-link" href={chatGPTSignOutPath('/')}>Sair</a>
-    </div>
-  );
-}
-
 export default function Home() {
   return (
     <main>
@@ -47,10 +23,7 @@ export default function Home() {
           <span className="brand-mark" aria-hidden="true">∞</span>
           <span>Bichos do Brasil</span>
         </a>
-        <nav className="header-actions" aria-label="Navegação principal">
-          <a className="header-link" href="#bichinhos">Conheça a turma</a>
-          <AccountActions />
-        </nav>
+        <a className="header-link" href="#bichinhos">Conheça a turma</a>
       </header>
 
       <section className="hero" id="inicio">
@@ -62,15 +35,12 @@ export default function Home() {
             corre até o mouse e faz companhia sem atrapalhar.
           </p>
           <div className="hero-actions">
-            {/* Downloads intentionally use a full navigation so auth redirects are never prefetched. */}
-            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-            <a className="button button-primary" href="/download/app">
+            <a className="button button-primary" href="/downloads/bichos-do-brasil-macos.zip" download>
               Baixar o aplicativo
               <span aria-hidden="true">↓</span>
             </a>
             <span className="system-note">Beta para macOS 13+ em Macs Apple Silicon</span>
           </div>
-          <p className="login-note">O site é aberto para todo mundo. Para baixar, você entra com sua conta; registramos seu e-mail e o item baixado apenas para contar os downloads.</p>
         </div>
 
         <div className="hero-art" aria-label="Mobivara, uma capivara com óculos de Möbius">
@@ -109,7 +79,8 @@ export default function Home() {
               <p className="math-topic"><span aria-hidden="true">∿</span> {pet.topic}</p>
               <a
                 className="download-link"
-                href={`/download/${pet.id}`}
+                href={`/bichinhos/${pet.id}.bichinho`}
+                download={`${pet.name}.bichinho`}
                 aria-label={`Baixar o arquivo da ${pet.name}`}
               >
                 Escolher {pet.name}
