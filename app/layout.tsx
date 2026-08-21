@@ -10,8 +10,24 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://bichos-do-brasil.guilherme-silveira.chatgpt.site'),
   title: 'Bichos do Brasil — seu bichinho de tela',
   description: 'Bichinhos brasileiros, fofinhos e matemáticos que seguem o cursor no macOS.',
+  openGraph: {
+    title: 'Bichos do Brasil',
+    description: 'Um bichinho brasileiro na sua tela.',
+    url: '/',
+    siteName: 'Bichos do Brasil',
+    locale: 'pt_BR',
+    type: 'website',
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Bichos do Brasil com a Mobivara' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Bichos do Brasil',
+    description: 'Um bichinho brasileiro na sua tela.',
+    images: ['/og.png'],
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
