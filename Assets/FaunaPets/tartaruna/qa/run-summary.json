@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/FaunaPets/tartaruna",
+  "spritesheet": "Assets/FaunaPets/tartaruna/final/spritesheet-extended.webp",
+  "validation": "Assets/FaunaPets/tartaruna/final/validation-extended.json",
+  "chroma_despill": "Assets/FaunaPets/tartaruna/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/FaunaPets/tartaruna/qa/contact-sheet-extended.png",
+  "contact_sheet_review": "Assets/FaunaPets/tartaruna/qa/contact-sheet-final-review.json",
+  "direction_sheet": "Assets/FaunaPets/tartaruna/qa/look-directions.png",
+  "direction_semantics": "Assets/FaunaPets/tartaruna/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/FaunaPets/tartaruna/qa/direction-blind-validation.json",
+  "continuity": "Assets/FaunaPets/tartaruna/qa/look-continuity.json",
+  "review": "Assets/FaunaPets/tartaruna/qa/review.json",
+  "package": ".codex/pets/tartaruna"
+}

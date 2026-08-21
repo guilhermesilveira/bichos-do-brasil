@@ -1,0 +1,7 @@
+Create one clean full-body reference sprite for Codex pet Micolume.
+
+Pet identity: Leontopithecus rosalia anatomically recognizable: vivid golden-orange fur, lion-like facial mane, tiny dark face, long slender fingers and very long tail. Semi-real creature-collector fantasy: the attached mane forms gentle flame-like locks without actual fire or detached glow. Cute large warm eyes..
+Style: Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `sticker`: Polished sticker mascot with bold clean shapes, crisp outline, flat colors, and minimal highlight detail. User style notes: Match the Mobivara reference's cute polished sticker rendering: compact whole body, thick clean dark outline, gentle dimensional shading, very large expressive eyes, readable at 40–44 points. Preserve realistic species traits plus exactly one integrated fantasy motif. No text, props, scenery, shadows, glow, floating effects, or Pokémon franchise-specific design elements..
+
+
+Place a single centered pose on a perfectly flat pure cyan #00FFFF chroma-key background. Keep the full pet visible, compact, readable at 192x208, and easy to animate. Preserve approved reference identity cues. No scenery, text, borders, checkerboard transparency, shadows, glows, detached effects, or extra props. Keep #00FFFF and close colors out of the pet, props, highlights, and effects.

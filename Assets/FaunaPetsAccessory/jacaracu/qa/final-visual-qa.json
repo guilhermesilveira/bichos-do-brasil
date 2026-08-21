@@ -1,0 +1,80 @@
+{
+  "pet": "Jacaracu",
+  "pass": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "warnings": [
+    "A QA cega marcou apenas ambiguidades horizontais intermediarias em 135, 157.5 e 337.5; a folha rotulada confirma os quadrantes corretos e o loop nao reverte.",
+    "A transicao 157.5->180 reduz a area preenchida em razao 1.259, mas a baseline e a altura pratica permanecem estaveis; a diferenca visivel e a oclusao natural da cauda e das laterais ao chegar a vista frontal para baixo, nao um pop de escala.",
+    "As transicoes 202.5->225, 225->247.5, 270->292.5 e 292.5->315 produzem avisos metricos coerentes com a passagem entre vista baixa, perfil e postura erguida; no tamanho normal nao ha snap de baseline, identidade ou registro.",
+    "A tesselação dorsal fica parcialmente ocluida nas vistas mais frontais, mas os grandes triangulos turquesa com contorno ambar continuam reconheciveis e fisicamente ligados ao dorso."
+  ],
+  "failures": [],
+  "animation_rows": [
+    {
+      "state": "idle",
+      "verdict": "pass",
+      "reason": "Piscadas e microvariacoes produzem repouso calmo, mantendo corpo, cauda e armadura estaveis."
+    },
+    {
+      "state": "running-right",
+      "verdict": "pass",
+      "reason": "O jacare-acu corre para a direita com oito fases alternadas, silhueta baixa e sem efeitos destacados."
+    },
+    {
+      "state": "running-left",
+      "verdict": "pass",
+      "reason": "O jacare-acu corre para a esquerda com passada alternada coerente e sem reversao de direcao."
+    },
+    {
+      "state": "waving",
+      "verdict": "pass",
+      "reason": "A pata dianteira levantada cria aceno legivel sem linhas de movimento ou elementos soltos."
+    },
+    {
+      "state": "jumping",
+      "verdict": "pass",
+      "reason": "Compressao, elevacao das patas e retorno formam salto claro sem sombra, poeira ou impacto destacado."
+    },
+    {
+      "state": "failed",
+      "verdict": "pass",
+      "reason": "Olhos, cabeca e corpo descem progressivamente em desalento e se recuperam preservando a identidade."
+    },
+    {
+      "state": "waiting",
+      "verdict": "pass",
+      "reason": "Postura frontal expectante e extensao da pata diferenciam espera de idle com apoio estavel."
+    },
+    {
+      "state": "running",
+      "verdict": "pass",
+      "reason": "Movimentos focados de olhos e cabeca comunicam processamento ativo sem corrida literal."
+    },
+    {
+      "state": "review",
+      "verdict": "pass",
+      "reason": "Varredura de olhos, cabeca e focinho comunica revisao distinta sem novo objeto ou deslocamento de registro."
+    }
+  ],
+  "identity": {
+    "verdict": "pass",
+    "reason": "O mesmo jacare-acu fofo, preto, de focinho largo, olhos grandes, mandibula creme e cauda longa permanece consistente nas nove animacoes e nas 16 direcoes."
+  },
+  "math_motif": {
+    "verdict": "pass",
+    "reason": "A armadura dorsal ambar com grandes triangulos turquesa tessellados permanece contrastante, estruturalmente ligada ao corpo e claramente reconhecivel no tamanho normal."
+  },
+  "directions": {
+    "verdict": "pass_with_warnings",
+    "reason": "Os quatro cardinais sao inequivocos; as 16 poses percorrem o relogio em ordem sem quadrante oposto ou reversao, e as tres ambiguidades cegas restantes sao apenas eixos horizontais quase verticais."
+  },
+  "continuity": {
+    "verdict": "pass_with_warnings",
+    "reason": "O fechamento critico 292.5->315->337.5->000 progride com bboxes 91x89 y74, 84x105 y58, 80x107 y56 e 84x109 y54, todos na mesma baseline. A extensao ocorre ao erguer o pescoco em 292.5->315; 315->337.5->000 fecha suavemente, sem pop de escala ou silhueta em 40x43.5 pt."
+  },
+  "transparency": {
+    "verdict": "pass",
+    "reason": "Atlas RGBA v2 1536x2288 validado, despill com ok true, alpha preservado, sem fringe e sem celulas nao usadas preenchidas."
+  },
+  "overall_reason": "O novo atlas do Jacaracu preserva especie, fofura, identidade e tesselação matematica clara; oferece nove animacoes completas e 16 direcoes semanticamente corretas. O antigo pop no fechamento foi removido, restando apenas avisos intermediarios coerentes com perspectiva e oclusao."
+}

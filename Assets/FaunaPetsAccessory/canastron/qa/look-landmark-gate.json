@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "coordinate_system": "viewer/screen coordinates",
+  "sources": {
+    "row9": "decoded/look-row-9-repair-source.png",
+    "row10": "decoded/look-row-10-repair-source.png"
+  },
+  "directions": [
+    {"direction":"000","verdict":"pass","nose":"above head center","pupils":"up","evidence":"raised snout and both eyes visibly aim upward"},
+    {"direction":"022.5","verdict":"pass","nose":"screen-right of head center","pupils":"up-right","evidence":"nose tip has crossed right while pupils remain high"},
+    {"direction":"045","verdict":"pass","nose":"screen-right of head center","pupils":"up-right","evidence":"rightward snout and upper-right eye rotation"},
+    {"direction":"067.5","verdict":"pass","nose":"screen-right of head center","pupils":"up-right","evidence":"rightward snout approaches the horizontal anchor"},
+    {"direction":"090","verdict":"pass","nose":"screen-right of head center","pupils":"right","evidence":"long snout extends unmistakably toward the image-right edge"},
+    {"direction":"112.5","verdict":"pass","nose":"screen-right of head center","pupils":"down-right","evidence":"rightward snout retained while the eye line lowers"},
+    {"direction":"135","verdict":"pass","nose":"screen-right of head center","pupils":"down-right","evidence":"nose and pupils remain right as head lowers"},
+    {"direction":"157.5","verdict":"pass","nose":"screen-right of head center","pupils":"down-right","evidence":"nearly-down pose retains a visible rightward component"},
+    {"direction":"180","verdict":"pass","nose":"below head center","pupils":"down","evidence":"front-facing long snout and pupils aim unmistakably downward"},
+    {"direction":"202.5","verdict":"pass","nose":"screen-left of head center","pupils":"down-left","evidence":"nose tip has crossed left while the eye line remains low"},
+    {"direction":"225","verdict":"pass","nose":"screen-left of head center","pupils":"down-left","evidence":"leftward snout and down-left pupils"},
+    {"direction":"247.5","verdict":"pass","nose":"screen-left of head center","pupils":"down-left","evidence":"leftward snout approaches the horizontal anchor"},
+    {"direction":"270","verdict":"pass","nose":"screen-left of head center","pupils":"left","evidence":"long snout extends unmistakably toward the image-left edge"},
+    {"direction":"292.5","verdict":"pass","nose":"screen-left of head center","pupils":"up-left","evidence":"leftward snout retained while the eye line rises"},
+    {"direction":"315","verdict":"pass","nose":"screen-left of head center","pupils":"up-left","evidence":"nose and pupils remain left as head rises"},
+    {"direction":"337.5","verdict":"pass","nose":"screen-left of head center","pupils":"up-left","evidence":"nearly-up pose retains a visible leftward component"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair":"horizontal-1","A":"ambiguous","B":"ambiguous","reason":"Both dogs face forward with centered noses and no definite horizontal aim."},
+    {"pair":"horizontal-2","A":"ambiguous","B":"ambiguous","reason":"Both poses are nearly frontal; any pupil offset is too slight to establish left or right."},
+    {"pair":"horizontal-3","A":"screen-right","B":"screen-left","reason":"A's pupils and muzzle aim right while B's aim left."},
+    {"pair":"horizontal-4","A":"screen-right","B":"screen-left","reason":"The opposing head turns clearly indicate right in A and left in B."},
+    {"pair":"horizontal-5","A":"screen-right","B":"screen-left","reason":"A's nose and gaze shift right; B's shift left."},
+    {"pair":"horizontal-6","A":"screen-left","B":"screen-right","reason":"A's face points left while B's lowered gaze and muzzle point right."},
+    {"pair":"horizontal-7","A":"screen-right","B":"screen-left","reason":"The lowered heads aim down-right in A and down-left in B."},
+    {"pair":"vertical-1","A":"up","B":"down","reason":"A's pupils and muzzle lift upward; B bows its head and eyes down."},
+    {"pair":"vertical-2","A":"down","B":"up","reason":"A's muzzle and gaze angle downward; B's pupils are clearly raised."},
+    {"pair":"vertical-3","A":"ambiguous","B":"down","reason":"A faces forward without a definite vertical cue; B looks down-right."},
+    {"pair":"vertical-4","A":"ambiguous","B":"up","reason":"A's right-facing gaze appears level; B's pupils and muzzle are visibly raised."},
+    {"pair":"vertical-5","A":"ambiguous","B":"down","reason":"A is frontal with no definite vertical aim; B's gaze angles down-left."},
+    {"pair":"vertical-6","A":"ambiguous","B":"ambiguous","reason":"A's frontal gaze and B's left-facing profile both appear vertically level."},
+    {"pair":"vertical-7","A":"ambiguous","B":"up","reason":"A's left-facing gaze appears level; B's pupils and muzzle angle upward."}
+  ]
+}

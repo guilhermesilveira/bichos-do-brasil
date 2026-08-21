@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "reviewed_by": "parent",
+  "contact_sheet": "qa/contact-sheet.png",
+  "evidence": [
+    "All nine standard rows preserve Tucanto's black body, white throat, orange-and-black bill, blue eye ring, and compact proportions.",
+    "The gold astrolabe remains visibly fused into the beak base across every state and is large enough to read at pet size.",
+    "Directional gait rows face opposite screen directions and alternate leg/wing cadence without detached effects.",
+    "Idle, waving, jumping, failed, waiting, running, and review remain visually distinct and preserve the same character identity.",
+    "The visible green edge in this pre-cleanup contact sheet is deferred to the single authoritative final v2 despill pass."
+  ]
+}

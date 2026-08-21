@@ -1,0 +1,88 @@
+{
+  "pairs": [
+    {
+      "pair": "horizontal-1",
+      "A": "ambiguous",
+      "B": "screen-right",
+      "reason": "A’s face is nearly frontal with centered pupils; B’s muzzle and eyes turn clearly right."
+    },
+    {
+      "pair": "horizontal-2",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A’s nose projects right; B’s muzzle and visible eye point left."
+    },
+    {
+      "pair": "horizontal-3",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A shows a right-facing profile; B shows a left-facing profile."
+    },
+    {
+      "pair": "horizontal-4",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A’s nose and pupil aim right; B’s nose and pupil aim left."
+    },
+    {
+      "pair": "horizontal-5",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A’s muzzle extends right; B’s face surface angles left."
+    },
+    {
+      "pair": "horizontal-6",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A’s nose and gaze turn left; B’s profile points right."
+    },
+    {
+      "pair": "horizontal-7",
+      "A": "screen-right",
+      "B": "ambiguous",
+      "reason": "A is clearly right-facing; B looks nearly straight downward without a definite lateral aim."
+    },
+    {
+      "pair": "vertical-1",
+      "A": "up",
+      "B": "down",
+      "reason": "A’s pupils and muzzle are raised; B’s head and gaze are lowered."
+    },
+    {
+      "pair": "vertical-2",
+      "A": "up",
+      "B": "ambiguous",
+      "reason": "A’s pupil and muzzle angle upward; B’s right-facing profile appears approximately level."
+    },
+    {
+      "pair": "vertical-3",
+      "A": "ambiguous",
+      "B": "up",
+      "reason": "A’s right-facing muzzle is nearly horizontal; B’s pupil and face angle upward."
+    },
+    {
+      "pair": "vertical-4",
+      "A": "ambiguous",
+      "B": "ambiguous",
+      "reason": "Both right-facing profiles appear level without a definite vertical aim."
+    },
+    {
+      "pair": "vertical-5",
+      "A": "ambiguous",
+      "B": "down",
+      "reason": "A faces forward with no clear vertical tilt; B’s pupils and muzzle point downward."
+    },
+    {
+      "pair": "vertical-6",
+      "A": "ambiguous",
+      "B": "down",
+      "reason": "A’s left-facing profile is approximately level; B’s eye and muzzle angle down-left."
+    },
+    {
+      "pair": "vertical-7",
+      "A": "ambiguous",
+      "B": "up",
+      "reason": "A’s left-facing muzzle lacks a definite vertical tilt; B’s pupil and nose are slightly raised."
+    }
+  ]
+}

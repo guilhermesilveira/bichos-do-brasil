@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair":"horizontal-1","A":"screen-right","B":"screen-left","reason":"Nose, muzzle, and pupils visibly point right for A and left for B."},
+    {"pair":"horizontal-2","A":"screen-left","B":"screen-right","reason":"A presents its muzzle and eye toward the left; B presents them toward the right."},
+    {"pair":"horizontal-3","A":"screen-right","B":"screen-left","reason":"A's nose and pupil lead right, while B's nose and pupil lead left."},
+    {"pair":"horizontal-4","A":"screen-right","B":"screen-left","reason":"The side-facing snouts and visible pupils point right in A and left in B."},
+    {"pair":"horizontal-5","A":"screen-right","B":"screen-left","reason":"A's muzzle projects right and B's projects left, with matching pupil placement."},
+    {"pair":"horizontal-6","A":"screen-left","B":"screen-right","reason":"A's lowered muzzle and pupil point left; B's lowered muzzle and pupil point right."},
+    {"pair":"horizontal-7","A":"screen-right","B":"screen-left","reason":"Despite the downward head tilt, A's eye and muzzle angle right and B's angle left."},
+    {"pair":"vertical-1","A":"up","B":"down","reason":"A's pupils sit high beneath a raised chin; B's head and pupils are directed downward."},
+    {"pair":"vertical-2","A":"up","B":"down","reason":"A lifts its muzzle and eyes; B bows its head toward its paws and tail."},
+    {"pair":"vertical-3","A":"down","B":"up","reason":"A's bowed head and lowered eye indicate down; B's raised muzzle and pupil indicate up."},
+    {"pair":"vertical-4","A":"down","B":"up","reason":"A's pupil is low with a slightly lowered muzzle; B's pupil and muzzle are visibly elevated."},
+    {"pair":"vertical-5","A":"up","B":"down","reason":"A raises its muzzle and eye; B lowers both toward the ground."},
+    {"pair":"vertical-6","A":"down","B":"up","reason":"A's gaze falls below level, while B's nose and pupil are lifted above level."},
+    {"pair":"vertical-7","A":"up","B":"down","reason":"A's pupil sits high with an elevated muzzle; B's pupil sits lower with a lowered muzzle."}
+  ]
+}

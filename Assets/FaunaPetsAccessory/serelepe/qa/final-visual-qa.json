@@ -1,0 +1,79 @@
+{
+  "pet": "Serelepe",
+  "pass": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "warnings": [
+    "O teste cego marcou ambiguidades apenas em eixos de direcoes intermediarias: 022.5, 045, 067.5, 135, 157.5, 202.5 e 292.5; a folha rotulada confirma os quadrantes e nao mostra reversao.",
+    "As transicoes 022.5->045, 202.5->225 e 337.5->000 sao outliers metricos; visualmente correspondem a mudancas graduais de cabeca e perspectiva, sem pop conspicuo de escala ou registro.",
+    "Os candidatos a alpha holes sao os vazios naturais da espiral da cauda e os espacos entre patas, corpo e cauda, nao buracos acidentais na silhueta preenchida."
+  ],
+  "failures": [],
+  "animation_rows": [
+    {
+      "state": "idle",
+      "verdict": "pass",
+      "reason": "Piscadas e pequenas mudancas de olhos criam microvariacao calma, mantendo corpo, cauda e escala estaveis."
+    },
+    {
+      "state": "running-right",
+      "verdict": "pass",
+      "reason": "O corpo aponta e se desloca para a direita com passada alternada, sem efeitos destacados."
+    },
+    {
+      "state": "running-left",
+      "verdict": "pass",
+      "reason": "O corpo aponta e se desloca para a esquerda com passada alternada e sem reversao."
+    },
+    {
+      "state": "waving",
+      "verdict": "pass",
+      "reason": "O aceno e legivel pela pata dianteira, sem linhas de movimento, brilhos ou elementos soltos."
+    },
+    {
+      "state": "jumping",
+      "verdict": "pass",
+      "reason": "Compressao, elevacao e pouso formam um salto claro apenas pela pose do corpo, sem sombra ou marca de impacto."
+    },
+    {
+      "state": "failed",
+      "verdict": "pass",
+      "reason": "Olhos, orelhas, cabeca e postura descem para uma expressao triste e retornam sem perder a identidade."
+    },
+    {
+      "state": "waiting",
+      "verdict": "pass",
+      "reason": "Pata estendida e expressao expectante diferenciam claramente espera de idle."
+    },
+    {
+      "state": "running",
+      "verdict": "pass",
+      "reason": "Olhar concentrado e pequenos gestos de pata comunicam processamento, sem corrida literal."
+    },
+    {
+      "state": "review",
+      "verdict": "pass",
+      "reason": "Inclinacao e varredura de cabeca e olhos comunicam revisao mantendo silhueta e baseline consistentes."
+    }
+  ],
+  "identity": {
+    "verdict": "pass",
+    "reason": "O mesmo esquilo brasileiro fofo, laranja, de olhos grandes e proporcoes compactas permanece reconhecivel em todas as linhas."
+  },
+  "math_motif": {
+    "verdict": "pass",
+    "reason": "A cauda enorme em espiral de Fibonacci, contornada por uma faixa dourada grossa e contrastante, e imediatamente legivel em todas as nove animacoes e nas 16 direcoes."
+  },
+  "directions": {
+    "verdict": "pass_with_warnings",
+    "reason": "Os quatro cardinais sao inequivocos e passaram a QA cega; os 16 quadros formam uma volta horaria coerente, com ambiguidades somente em eixos intermediarios sutis."
+  },
+  "continuity": {
+    "verdict": "pass_with_warnings",
+    "reason": "Nao ha corte, sobreposicao de slots, salto de baseline, identidade quebrada ou buraco corporal visivel. Os outliers metricos retidos nao produzem defeito conspicuo na folha normal."
+  },
+  "transparency": {
+    "verdict": "pass",
+    "reason": "Atlas RGBA v2 1536x2288 validado, despill com ok true, sem chroma opaco ou fringe e com celulas nao usadas transparentes."
+  },
+  "overall_reason": "O Serelepe preserva identidade, animacoes semanticamente distintas e o motivo matematico mais legivel do conjunto. Os cardinais e quadrantes direcionais estao corretos, e os avisos restantes sao sutis e intermediarios."
+}

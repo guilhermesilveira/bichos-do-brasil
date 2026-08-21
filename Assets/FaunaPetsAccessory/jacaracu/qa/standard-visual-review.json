@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "reviewed_by": "parent",
+  "contact_sheet": "qa/contact-sheet.png",
+  "evidence": [
+    "All nine rows preserve the same compact black jacare-acu body, cream jaw, large eyes, tail, and low silhouette.",
+    "The amber dorsal armor and large turquoise tessellated triangles remain clear and structurally attached in every frame.",
+    "Rightward and leftward gait rows face opposite screen directions with alternating limb and body compression cadence.",
+    "Idle, waving, jumping, failed, waiting, running, and review have distinct readable motions without detached effects or identity drift.",
+    "Chroma fringe in this intermediate contact sheet is deferred to the single final v2 despill pass."
+  ]
+}

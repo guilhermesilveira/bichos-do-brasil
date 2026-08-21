@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "strip": "Assets/FaunaPetsAccessory/jacaracu/decoded/look-anchors-approved.png",
+  "directions": [
+    "000",
+    "090",
+    "180",
+    "270"
+  ],
+  "errors": [],
+  "anchors": [
+    {
+      "direction": "000",
+      "source_box": [
+        0,
+        0,
+        192,
+        208
+      ],
+      "used_pixels": 14299,
+      "edge_pixels": 0,
+      "output": "Assets/FaunaPetsAccessory/jacaracu/qa/cardinal-anchors-verified/000.png"
+    },
+    {
+      "direction": "090",
+      "source_box": [
+        192,
+        0,
+        384,
+        208
+      ],
+      "used_pixels": 12504,
+      "edge_pixels": 0,
+      "output": "Assets/FaunaPetsAccessory/jacaracu/qa/cardinal-anchors-verified/090.png"
+    },
+    {
+      "direction": "180",
+      "source_box": [
+        384,
+        0,
+        576,
+        208
+      ],
+      "used_pixels": 15726,
+      "edge_pixels": 0,
+      "output": "Assets/FaunaPetsAccessory/jacaracu/qa/cardinal-anchors-verified/180.png"
+    },
+    {
+      "direction": "270",
+      "source_box": [
+        576,
+        0,
+        768,
+        208
+      ],
+      "used_pixels": 12249,
+      "edge_pixels": 0,
+      "output": "Assets/FaunaPetsAccessory/jacaracu/qa/cardinal-anchors-verified/270.png"
+    }
+  ]
+}

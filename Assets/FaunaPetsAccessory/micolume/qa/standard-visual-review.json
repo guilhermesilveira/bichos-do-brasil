@@ -1,0 +1,5 @@
+{
+  "ok": true,
+  "reviewer": "independent-subagent",
+  "note": "As duas corridas têm perfis inequívocos, escala equivalente ao idle e playback estável: running-right mantém 198 px de altura e base y=203; running-left varia apenas 196–198 px e base y=202–203, sem pop, flutuação ou recorte, com cauda e Sierpiński preservados."
+}

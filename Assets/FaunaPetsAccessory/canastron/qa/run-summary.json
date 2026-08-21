@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/FaunaPetsAccessory/canastron",
+  "spritesheet": "Assets/FaunaPetsAccessory/canastron/final/spritesheet-extended.webp",
+  "validation": "Assets/FaunaPetsAccessory/canastron/final/validation-extended.json",
+  "chroma_despill": "Assets/FaunaPetsAccessory/canastron/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/FaunaPetsAccessory/canastron/qa/contact-sheet-extended.png",
+  "direction_sheet": "Assets/FaunaPetsAccessory/canastron/qa/look-directions.png",
+  "direction_semantics": "Assets/FaunaPetsAccessory/canastron/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/FaunaPetsAccessory/canastron/qa/direction-blind-validation.json",
+  "continuity": "Assets/FaunaPetsAccessory/canastron/qa/look-continuity.json",
+  "final_visual_qa": "Assets/FaunaPetsAccessory/canastron/qa/final-visual-qa.json",
+  "package": ".codex/pets/canastron",
+  "spritesheet_sha256": "1c47a7ed34d08fddbba8462074020eaf83fbb09f95100f1322abddd2743151fa"
+}

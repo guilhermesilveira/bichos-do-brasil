@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/FaunaPetsAccessory/tucanto",
+  "spritesheet": "Assets/FaunaPetsAccessory/tucanto/final/spritesheet-extended.webp",
+  "validation": "Assets/FaunaPetsAccessory/tucanto/final/validation-extended.json",
+  "chroma_despill": "Assets/FaunaPetsAccessory/tucanto/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/FaunaPetsAccessory/tucanto/qa/contact-sheet-extended.png",
+  "direction_sheet": "Assets/FaunaPetsAccessory/tucanto/qa/look-directions.png",
+  "direction_semantics": "Assets/FaunaPetsAccessory/tucanto/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/FaunaPetsAccessory/tucanto/qa/direction-blind-validation.json",
+  "continuity": "Assets/FaunaPetsAccessory/tucanto/qa/look-continuity.json",
+  "final_visual_qa": "Assets/FaunaPetsAccessory/tucanto/qa/final-visual-qa.json",
+  "package": ".codex/pets/tucanto",
+  "spritesheet_sha256": "fcfc71bffa133d016119ce2954571911508007b3f76668bae19bce8403f334c9"
+}

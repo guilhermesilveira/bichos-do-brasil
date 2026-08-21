@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "source": "qa/look-continuity.json",
+  "boundaries": [
+    {"from":"067.5","to":"090","diffPixels":1948,"centerDelta":2.0,"areaRatio":1.0103990640842324},
+    {"from":"157.5","to":"180","diffPixels":6888,"centerDelta":13.46291201783626,"areaRatio":1.091208380097269},
+    {"from":"247.5","to":"270","diffPixels":2046,"centerDelta":1.0,"areaRatio":1.0221874361941061},
+    {"from":"337.5","to":"000","diffPixels":5117,"centerDelta":12.041594578792296,"areaRatio":1.0409743827364797}
+  ],
+  "visual_review": "The two high center deltas follow the natural down/up head-family boundary; labeled normal-size review shows stable shell scale, paw baseline, attachment, and no clipping or loop reversal."
+}

@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "artifact": "qa/look-directions.png",
+  "directions": [
+    {
+      "direction": "000",
+      "expected": "up",
+      "observed": "up",
+      "verdict": "pass",
+      "horizontal_axis": "neutral",
+      "vertical_axis": "Olhos, focinho e cabeca elevados.",
+      "reason": "Cardinal superior inequivoco e confirmado pela QA cega."
+    },
+    {
+      "direction": "022.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "warning",
+      "horizontal_axis": "Focinho e pupilas iniciam giro para a direita.",
+      "vertical_axis": "Olhar ainda alto, embora o eixo vertical isolado tenha sido ambiguo na QA cega.",
+      "reason": "Quadrante superior direito e progressao rotulada estao claros."
+    },
+    {
+      "direction": "045",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "warning",
+      "horizontal_axis": "Face e nariz claramente a direita.",
+      "vertical_axis": "Pupilas elevadas; eixo vertical isolado foi ambiguo na QA cega.",
+      "reason": "A pose permanece no quadrante superior direito sem reversao."
+    },
+    {
+      "direction": "067.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "warning",
+      "horizontal_axis": "Perfil, nariz e olhos apontam para a direita.",
+      "vertical_axis": "Componente superior e sutil no teste cego, mas aparece no arco entre 045 e 090.",
+      "reason": "Direita e inequivoca e o passo permanece coerente no quadrante superior."
+    },
+    {
+      "direction": "090",
+      "expected": "right",
+      "observed": "right",
+      "verdict": "pass",
+      "horizontal_axis": "Perfil, focinho e pupilas apontam inequivocamente para a direita.",
+      "vertical_axis": "Neutro.",
+      "reason": "Cardinal direito confirmado pela QA cega."
+    },
+    {
+      "direction": "112.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "horizontal_axis": "Nariz e face permanecem a direita do centro.",
+      "vertical_axis": "Pupilas e focinho comecam a descer.",
+      "reason": "Primeiro passo inferior direito claramente legivel."
+    },
+    {
+      "direction": "135",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "warning",
+      "horizontal_axis": "Giro a direita e sutil isoladamente, mas visivel no nariz e na sequencia.",
+      "vertical_axis": "Cabeca, focinho e pupilas apontam para baixo.",
+      "reason": "A QA cega marcou o horizontal ambiguo; a folha rotulada confirma o quadrante inferior direito."
+    },
+    {
+      "direction": "157.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "warning",
+      "horizontal_axis": "Desvio direito discreto antes do cardinal 180.",
+      "vertical_axis": "Cabeca e olhar claramente baixos.",
+      "reason": "Horizontal isolado ambiguo na QA cega, sem quadrante errado ou reversao na sequencia."
+    },
+    {
+      "direction": "180",
+      "expected": "down",
+      "observed": "down",
+      "verdict": "pass",
+      "horizontal_axis": "Neutro.",
+      "vertical_axis": "Cabeca, focinho e pupilas apontam inequivocamente para baixo.",
+      "reason": "Cardinal inferior confirmado pela QA cega."
+    },
+    {
+      "direction": "202.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "warning",
+      "horizontal_axis": "Inicio do giro para a esquerda e discreto e foi ambiguo isoladamente na QA cega.",
+      "vertical_axis": "Olhos e focinho permanecem claramente baixos.",
+      "reason": "A sequencia rotulada mostra o primeiro passo inferior esquerdo sem reversao."
+    },
+    {
+      "direction": "225",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "horizontal_axis": "Nariz, face e pupilas apontam para a esquerda.",
+      "vertical_axis": "Cabeca e olhar permanecem baixos.",
+      "reason": "Quadrante inferior esquerdo claro."
+    },
+    {
+      "direction": "247.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "horizontal_axis": "Perfil e focinho apontam claramente para a esquerda.",
+      "vertical_axis": "Olhar ainda abaixo do neutro ao se aproximar de 270.",
+      "reason": "Passo inferior esquerdo legivel e continuo."
+    },
+    {
+      "direction": "270",
+      "expected": "left",
+      "observed": "left",
+      "verdict": "pass",
+      "horizontal_axis": "Perfil, nariz e pupilas apontam inequivocamente para a esquerda.",
+      "vertical_axis": "Neutro.",
+      "reason": "Cardinal esquerdo confirmado pela QA cega."
+    },
+    {
+      "direction": "292.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "warning",
+      "horizontal_axis": "Nariz e perfil permanecem claramente a esquerda.",
+      "vertical_axis": "Inicio da elevacao e sutil e foi ambiguo isoladamente na QA cega.",
+      "reason": "A folha rotulada confirma o primeiro passo superior esquerdo sem reversao."
+    },
+    {
+      "direction": "315",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Face e focinho apontam para a esquerda.",
+      "vertical_axis": "Pupilas e cabeca claramente elevadas.",
+      "reason": "Quadrante superior esquerdo claro."
+    },
+    {
+      "direction": "337.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Nariz ainda a esquerda antes de fechar o arco em 000.",
+      "vertical_axis": "Olhos, focinho e cabeca bem elevados.",
+      "reason": "Ultimo passo superior esquerdo confirmado pelos dois eixos na QA cega."
+    }
+  ],
+  "continuity_review": "Passa com avisos metricos: 022.5->045, 202.5->225 e 337.5->000 mudam mais pixels, mas a folha normal mostra transicao coerente de perspectiva, sem snap conspicuo, pop de escala, salto de baseline ou quebra de identidade.",
+  "identity_review": "O mesmo esquilo laranja fofo, com olhos grandes, barriga creme e cauda espiral volumosa, permanece consistente em todo o ciclo.",
+  "math_motif_review": "A espiral de Fibonacci da cauda e a faixa dourada grossa permanecem grandes, contrastantes e imediatamente reconheciveis nas 16 direcoes.",
+  "transparency_review": "Atlas v2 e despill passam; o fundo esta transparente e os vazios detectados correspondem a espiral e espacos naturais entre membros.",
+  "final_visual_qa": "qa/final-visual-qa.json"
+}

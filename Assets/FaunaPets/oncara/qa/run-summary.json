@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/FaunaPets/oncara",
+  "spritesheet": "Assets/FaunaPets/oncara/final/spritesheet-extended.webp",
+  "validation": "Assets/FaunaPets/oncara/final/validation-extended.json",
+  "chroma_despill": "Assets/FaunaPets/oncara/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/FaunaPets/oncara/qa/contact-sheet-extended.png",
+  "contact_sheet_review": "Assets/FaunaPets/oncara/qa/contact-sheet-final-review.json",
+  "direction_sheet": "Assets/FaunaPets/oncara/qa/look-directions.png",
+  "direction_semantics": "Assets/FaunaPets/oncara/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/FaunaPets/oncara/qa/direction-blind-validation.json",
+  "continuity": "Assets/FaunaPets/oncara/qa/look-continuity.json",
+  "review": "Assets/FaunaPets/oncara/qa/review.json",
+  "package": ".codex/pets/oncara"
+}

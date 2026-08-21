@@ -9,6 +9,10 @@ let package = Package(
         .executableTarget(
             name: "CapivaraMobius",
             path: "Sources/CapivaraMobius"
-        )
+        ),
+        .testTarget(
+            name: "CapivaraMobiusTests",
+            dependencies: ["CapivaraMobius"]
+        ),
     ]
 )

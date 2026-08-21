@@ -5,21 +5,51 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>pt_BR</string>
     <key>CFBundleDisplayName</key>
-    <string>Capivara Möbius</string>
+    <string>Bichos do Brasil</string>
     <key>CFBundleExecutable</key>
     <string>CapivaraMobius</string>
     <key>CFBundleIdentifier</key>
-    <string>br.com.guilhermesilveira.capivara-mobius</string>
+    <string>br.com.guilhermesilveira.bichos-do-brasil</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>Capivara Möbius</string>
+    <string>Bichos do Brasil</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
+    <key>CFBundleDocumentTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeExtensions</key>
+            <array>
+                <string>bichinho</string>
+            </array>
+            <key>CFBundleTypeName</key>
+            <string>Bichinho dos Bichos do Brasil</string>
+            <key>CFBundleTypeRole</key>
+            <string>Viewer</string>
+            <key>LSHandlerRank</key>
+            <string>Owner</string>
+            <key>LSItemContentTypes</key>
+            <array>
+                <string>br.com.guilhermesilveira.bichos-do-brasil.bichinho</string>
+            </array>
+        </dict>
+    </array>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>br.com.guilhermesilveira.bichos-do-brasil.activate</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>bichosdobrasil</string>
+            </array>
+        </dict>
+    </array>
     <key>CFBundleShortVersionString</key>
-    <string>1.0.0</string>
+    <string>1.0.1</string>
     <key>CFBundleVersion</key>
-    <string>1</string>
+    <string>2</string>
     <key>LSMinimumSystemVersion</key>
     <string>13.0</string>
     <key>LSUIElement</key>
@@ -28,5 +58,31 @@
     <true/>
     <key>NSPrincipalClass</key>
     <string>NSApplication</string>
+    <key>PetID</key>
+    <string>mobivara</string>
+    <key>PetDisplayName</key>
+    <string>Mobivara</string>
+    <key>PetSpecies</key>
+    <string>Hydrochoerus hydrochaeris</string>
+    <key>UTExportedTypeDeclarations</key>
+    <array>
+        <dict>
+            <key>UTTypeConformsTo</key>
+            <array>
+                <string>public.png</string>
+            </array>
+            <key>UTTypeDescription</key>
+            <string>Bichinho dos Bichos do Brasil</string>
+            <key>UTTypeIdentifier</key>
+            <string>br.com.guilhermesilveira.bichos-do-brasil.bichinho</string>
+            <key>UTTypeTagSpecification</key>
+            <dict>
+                <key>public.filename-extension</key>
+                <array>
+                    <string>bichinho</string>
+                </array>
+            </dict>
+        </dict>
+    </array>
 </dict>
 </plist>

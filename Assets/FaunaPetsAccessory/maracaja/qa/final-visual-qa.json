@@ -1,0 +1,80 @@
+{
+  "pet": "Maracaja",
+  "pass": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "warnings": [
+    "A QA cega marcou componentes verticais intermediarias de 067.5, 112.5, 135, 157.5 e 247.5 como ambiguas; a folha rotulada confirma os quadrantes pelo arco ordenado de olhos, focinho e cabeca, sem reversao.",
+    "157.5->180 e um outlier de diferenca ao passar de tres-quartos para frontal, mas o centro muda apenas 7.4 px e a area 8.2%; no tamanho normal nao ha snap conspicuo de escala ou registro.",
+    "337.5->000 muda a perspectiva de tres-quartos para frontal com 5.2 px de centro e 5.1% de area; a volta fecha de forma coerente e sem pop visivel.",
+    "Os GIFs de preview antecedem a reparacao direcional, mas representam corretamente as nove linhas padrao, que nao foram alteradas; a folha direcional e o atlas estendido atuais confirmam a reparacao."
+  ],
+  "failures": [],
+  "animation_rows": [
+    {
+      "state": "idle",
+      "verdict": "pass",
+      "reason": "Piscadas sutis criam microvariacao calma com corpo, cauda, gola e disco estaveis."
+    },
+    {
+      "state": "running-right",
+      "verdict": "pass",
+      "reason": "O gato aponta e corre para a direita com passada alternada, sem efeitos destacados."
+    },
+    {
+      "state": "running-left",
+      "verdict": "pass",
+      "reason": "O gato aponta e corre para a esquerda com passada alternada e sem reversao."
+    },
+    {
+      "state": "waving",
+      "verdict": "pass",
+      "reason": "A pata dianteira produz aceno inequivoco sem linhas de movimento ou elementos soltos."
+    },
+    {
+      "state": "jumping",
+      "verdict": "pass",
+      "reason": "Agachamento, elevacao e retorno formam salto claro sem sombra, poeira ou impacto."
+    },
+    {
+      "state": "failed",
+      "verdict": "pass",
+      "reason": "Orelhas, olhos, cabeca e postura descem progressivamente e se recuperam mantendo identidade."
+    },
+    {
+      "state": "waiting",
+      "verdict": "pass",
+      "reason": "Pata levantada, olhos atentos e cabeca inclinada diferenciam espera de idle."
+    },
+    {
+      "state": "running",
+      "verdict": "pass",
+      "reason": "Olhos, palpebras e pequenos giros de cabeca comunicam processamento concentrado sem corrida literal."
+    },
+    {
+      "state": "review",
+      "verdict": "pass",
+      "reason": "Varredura de olhos e cabeca para cima, baixo e lados comunica revisao com baseline estavel."
+    }
+  ],
+  "identity": {
+    "verdict": "pass",
+    "reason": "O mesmo gato-maracaja fofo, dourado, pintado, de olhos grandes, cauda longa anelada e proporcoes compactas permanece consistente em todas as linhas."
+  },
+  "math_motif": {
+    "verdict": "pass",
+    "reason": "A gola azul-marinho assimetrica e o grande disco dourado de fases lunares permanecem contrastantes, conectados e claramente legiveis nas animacoes e direcoes."
+  },
+  "directions": {
+    "verdict": "pass_with_warnings",
+    "reason": "Os quatro cardinais sao inequivocos e todos os eixos horizontais passam; as componentes verticais sutis permanecem nos quadrantes corretos no loop rotulado."
+  },
+  "continuity": {
+    "verdict": "pass_with_warnings",
+    "reason": "Os outliers 157.5->180 e 337.5->000 refletem mudancas naturais de perspectiva com escala, centro, patas e torso estaveis, sem snap ou reversao visivel."
+  },
+  "transparency": {
+    "verdict": "pass",
+    "reason": "Atlas RGBA v2 1536x2288 validado, despill com ok true, sem chroma opaco ou fringe e com celulas nao usadas transparentes."
+  },
+  "overall_reason": "O Maracaja reparado preserva identidade e motivo matematico claro, possui nove animacoes legiveis e completa um loop direcional correto e continuo, com apenas eixos verticais intermediarios sutis."
+}

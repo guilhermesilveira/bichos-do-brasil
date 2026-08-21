@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "artifact": "qa/look-directions.png",
+  "directions": {
+    "135": "warning: Quadrante direito e sequência descendente são coerentes, embora o eixo vertical isolado seja sutil.",
+    "180": "pass: Olhos e cabeça apontam claramente para baixo; gate cardinal cego passou.",
+    "225": "pass: Cabeça, focinho e olhos ocupam claramente o quadrante inferior esquerdo.",
+    "270": "pass: Perfil e olhos apontam inequivocamente para a esquerda; gate cardinal cego passou.",
+    "315": "warning: Esquerda é clara e a elevação progride; eixo vertical isolado ficou sutil.",
+    "000": "pass: Olhos, focinho e cabeça apontam claramente para cima; gate cardinal cego passou.",
+    "022.5": "pass: Olhar alto com início de giro para a direita.",
+    "045": "pass: Cabeça e olhos ocupam claramente o quadrante superior direito.",
+    "067.5": "warning: Direita é clara; componente vertical é sutil no teste cego, mas a progressão rotulada é coerente.",
+    "090": "pass: Perfil e olhos apontam inequivocamente para a direita; gate cardinal cego passou.",
+    "112.5": "warning: Direita é clara e a descida inicia suavemente; eixo vertical ficou sutil no teste cego.",
+    "157.5": "warning: Continua à direita e chega suavemente ao 180; componente descendente isolado foi ambíguo.",
+    "202.5": "warning: Descida é clara e o giro à esquerda aparece na sequência; eixo horizontal isolado foi ambíguo.",
+    "247.5": "warning: Esquerda é clara; componente vertical ficou sutil, sem reversão do arco.",
+    "292.5": "pass: Giro esquerdo e elevação são legíveis.",
+    "337.5": "warning: Pose quase vertical anterior ao 000; componentes esquerda/cima são sutis, mas não há inversão nem quadrante errado."
+  },
+  "continuity_review": "Não há corte, salto de baseline, escala incoerente ou buraco corporal visível. Outliers métricos em 157.5→180, 270→292.5 e 337.5→000 refletem mudanças naturais de pose; a última transição tem expansão frontal mais perceptível, mas aceitável.",
+  "identity_review": "Mesmo mico-leão-dourado fofo em todas as linhas: juba laranja, face escura, proporções compactas, patas e cauda longa consistentes.",
+  "math_motif_review": "O triângulo de Sierpiński turquesa, grande e contrastante na juba/ombro, permanece imediatamente reconhecível nas animações e direções.",
+  "final_visual_qa": "qa/final-visual-qa.json"
+}

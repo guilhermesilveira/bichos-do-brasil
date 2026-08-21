@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "artifact": "qa/look-directions.png",
+  "directions": [
+    {
+      "direction": "000",
+      "expected": "up",
+      "observed": "up",
+      "verdict": "pass",
+      "horizontal_axis": "Neutro frontal.",
+      "vertical_axis": "Eixo longo do bico aponta inequivocamente para cima.",
+      "reason": "Cardinal superior confirmado pela QA cega."
+    },
+    {
+      "direction": "022.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "horizontal_axis": "Ponta do bico deslocada para a direita.",
+      "vertical_axis": "Bico permanece fortemente elevado.",
+      "reason": "Primeiro passo superior direito claro nos dois eixos."
+    },
+    {
+      "direction": "045",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e olho apontam para a direita.",
+      "vertical_axis": "Eixo do bico ainda aponta para cima.",
+      "reason": "Quadrante superior direito inequivoco."
+    },
+    {
+      "direction": "067.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "warning",
+      "horizontal_axis": "Bico aponta claramente para a direita.",
+      "vertical_axis": "Elevacao final antes de 090 e sutil e ficou ambigua isoladamente na QA cega.",
+      "reason": "A folha rotulada confirma o quadrante superior direito sem reversao."
+    },
+    {
+      "direction": "090",
+      "expected": "right",
+      "observed": "right",
+      "verdict": "pass",
+      "horizontal_axis": "Bico longo aponta horizontalmente para a direita.",
+      "vertical_axis": "Neutro.",
+      "reason": "Cardinal direito confirmado pela QA cega."
+    },
+    {
+      "direction": "112.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "horizontal_axis": "Ponta do bico permanece a direita.",
+      "vertical_axis": "Bico comeca a inclinar para baixo.",
+      "reason": "Primeiro passo inferior direito claro."
+    },
+    {
+      "direction": "135",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e olho permanecem a direita.",
+      "vertical_axis": "Eixo do bico aponta fortemente para baixo.",
+      "reason": "Quadrante inferior direito inequivoco."
+    },
+    {
+      "direction": "157.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "warning",
+      "horizontal_axis": "Desvio direito e sutil na vista quase frontal e foi ambiguo na QA cega.",
+      "vertical_axis": "Bico aponta claramente para baixo.",
+      "reason": "A sequencia rotulada confirma o ultimo passo inferior direito antes de 180."
+    },
+    {
+      "direction": "180",
+      "expected": "down",
+      "observed": "down",
+      "verdict": "pass",
+      "horizontal_axis": "Neutro frontal.",
+      "vertical_axis": "Eixo longo do bico aponta inequivocamente para baixo.",
+      "reason": "Cardinal inferior confirmado pela QA cega."
+    },
+    {
+      "direction": "202.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "horizontal_axis": "Ponta e eixo do bico cruzam claramente para a esquerda.",
+      "vertical_axis": "Bico permanece inclinado para baixo.",
+      "reason": "Reparo confirmado nos dois eixos pela QA cega; inicia corretamente o arco inferior esquerdo."
+    },
+    {
+      "direction": "225",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e olho apontam para a esquerda.",
+      "vertical_axis": "Eixo do bico permanece baixo.",
+      "reason": "Quadrante inferior esquerdo claro."
+    },
+    {
+      "direction": "247.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "warning",
+      "horizontal_axis": "Bico aponta claramente para a esquerda.",
+      "vertical_axis": "Componente inferior e sutil ao se aproximar de 270 e ficou ambiguo isoladamente.",
+      "reason": "A folha rotulada conserva o arco inferior esquerdo sem subida ou reversao."
+    },
+    {
+      "direction": "270",
+      "expected": "left",
+      "observed": "left",
+      "verdict": "pass",
+      "horizontal_axis": "Bico longo aponta horizontalmente para a esquerda.",
+      "vertical_axis": "Neutro.",
+      "reason": "Cardinal esquerdo confirmado pela QA cega."
+    },
+    {
+      "direction": "292.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Ponta do bico permanece a esquerda.",
+      "vertical_axis": "Bico inicia inclinacao clara para cima.",
+      "reason": "Primeiro passo superior esquerdo confirmado nos dois eixos pela QA cega."
+    },
+    {
+      "direction": "315",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e olho apontam para a esquerda.",
+      "vertical_axis": "Eixo do bico esta fortemente elevado.",
+      "reason": "Quadrante superior esquerdo inequivoco."
+    },
+    {
+      "direction": "337.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Ponta do bico permanece nitidamente a esquerda antes de fechar em 000.",
+      "vertical_axis": "Bico aponta claramente para cima.",
+      "reason": "Ambos os eixos passaram na QA cega; o ultimo passo fecha o arco sem reversao."
+    }
+  ],
+  "continuity_review": "Passa com avisos metricos: o bico comprido desloca o centro ao girar, especialmente em 045->067.5, 270->292.5 e 337.5->000. Patas, torso e baseline permanecem ancorados, sem snap conspicuo, corte ou quebra de identidade.",
+  "identity_review": "O mesmo tucano-toco preto e branco, de olho azul, bico laranja com ponta preta e patas azuladas permanece consistente no ciclo completo.",
+  "math_motif_review": "O astrolabio dourado integrado a base do bico permanece grande, contrastante, conectado e legivel nas 16 direcoes.",
+  "transparency_review": "Atlas v2 e despill passam; o fundo esta transparente, e os poucos candidatos a alpha hole correspondem a vazios naturais entre bico, astrolabio e corpo.",
+  "final_visual_qa": "qa/final-visual-qa.json"
+}

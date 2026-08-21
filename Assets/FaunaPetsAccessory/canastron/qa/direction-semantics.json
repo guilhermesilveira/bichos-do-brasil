@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "artifact": "qa/look-directions.png",
+  "directions": [
+    {
+      "direction": "000",
+      "expected": "up",
+      "observed": "up",
+      "verdict": "pass",
+      "horizontal_axis": "Neutro frontal.",
+      "vertical_axis": "Focinho aponta inequivocamente para cima.",
+      "reason": "Cardinal superior confirmado pela QA cega."
+    },
+    {
+      "direction": "022.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "warning",
+      "horizontal_axis": "Cabeca e focinho deslocam-se claramente para a direita.",
+      "vertical_axis": "Componente superior sutil na vista quase frontal e ambigua isoladamente na QA cega.",
+      "reason": "A folha rotulada confirma o primeiro passo superior direito sem reversao."
+    },
+    {
+      "direction": "045",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "warning",
+      "horizontal_axis": "Focinho aponta claramente para a direita.",
+      "vertical_axis": "Elevacao e moderada, mas ficou ambigua isoladamente na QA cega.",
+      "reason": "O loop rotulado mantem o quadrante superior direito e progride coerentemente ate 090."
+    },
+    {
+      "direction": "067.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "warning",
+      "horizontal_axis": "Cabeca e focinho apontam inequivocamente para a direita.",
+      "vertical_axis": "Elevacao final antes de 090 e sutil e ambigua isoladamente na QA cega.",
+      "reason": "A folha rotulada confirma o quadrante superior direito sem queda ou reversao."
+    },
+    {
+      "direction": "090",
+      "expected": "right",
+      "observed": "right",
+      "verdict": "pass",
+      "horizontal_axis": "Focinho comprido aponta horizontalmente para a direita.",
+      "vertical_axis": "Neutro.",
+      "reason": "Cardinal direito confirmado pela QA cega."
+    },
+    {
+      "direction": "112.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "warning",
+      "horizontal_axis": "Cabeca e focinho permanecem claramente a direita.",
+      "vertical_axis": "Componente inferior inicial e sutil e ambigua isoladamente na QA cega.",
+      "reason": "O loop rotulado confirma o primeiro passo inferior direito sem subida ou reversao."
+    },
+    {
+      "direction": "135",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "horizontal_axis": "Focinho e olho permanecem voltados para a direita.",
+      "vertical_axis": "Focinho inclina-se claramente para baixo.",
+      "reason": "Quadrante inferior direito inequivoco na folha rotulada."
+    },
+    {
+      "direction": "157.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "horizontal_axis": "Desvio direito permanece legivel antes da vista frontal.",
+      "vertical_axis": "Focinho aponta fortemente para baixo.",
+      "reason": "Ambos os eixos passam na QA cega; fecha corretamente o arco inferior direito."
+    },
+    {
+      "direction": "180",
+      "expected": "down",
+      "observed": "down",
+      "verdict": "pass",
+      "horizontal_axis": "Neutro frontal.",
+      "vertical_axis": "Focinho aponta inequivocamente para baixo.",
+      "reason": "Cardinal inferior confirmado pela QA cega."
+    },
+    {
+      "direction": "202.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "warning",
+      "horizontal_axis": "Desvio esquerdo e sutil na vista quase frontal e ambigua isoladamente na QA cega.",
+      "vertical_axis": "Focinho permanece claramente inclinado para baixo.",
+      "reason": "A sequencia rotulada confirma o primeiro passo inferior esquerdo, sem quadrante direito ou reversao."
+    },
+    {
+      "direction": "225",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "horizontal_axis": "Focinho e olho apontam claramente para a esquerda.",
+      "vertical_axis": "Focinho permanece inclinado para baixo.",
+      "reason": "Quadrante inferior esquerdo inequivoco."
+    },
+    {
+      "direction": "247.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "warning",
+      "horizontal_axis": "Cabeca e focinho apontam inequivocamente para a esquerda.",
+      "vertical_axis": "Componente inferior final antes de 270 e sutil e ambigua isoladamente na QA cega.",
+      "reason": "A folha rotulada mantem o arco inferior esquerdo sem subida ou reversao."
+    },
+    {
+      "direction": "270",
+      "expected": "left",
+      "observed": "left",
+      "verdict": "pass",
+      "horizontal_axis": "Focinho comprido aponta horizontalmente para a esquerda.",
+      "vertical_axis": "Neutro.",
+      "reason": "Cardinal esquerdo confirmado pela QA cega."
+    },
+    {
+      "direction": "292.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "warning",
+      "horizontal_axis": "Cabeca e focinho permanecem claramente a esquerda.",
+      "vertical_axis": "Componente superior inicial e sutil e ambigua isoladamente na QA cega.",
+      "reason": "O loop rotulado confirma o primeiro passo superior esquerdo, sem queda ou reversao."
+    },
+    {
+      "direction": "315",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Focinho e olho apontam claramente para a esquerda.",
+      "vertical_axis": "Focinho encontra-se claramente elevado.",
+      "reason": "Quadrante superior esquerdo inequivoco."
+    },
+    {
+      "direction": "337.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Desvio esquerdo permanece legivel antes do fechamento frontal.",
+      "vertical_axis": "Focinho aponta fortemente para cima.",
+      "reason": "Ambos os eixos passam na QA cega; fecha corretamente o arco superior esquerdo."
+    }
+  ],
+  "continuity_review": "Passa com avisos metricos: em 157.5->180 (centro 13.46 px, area 1.091, diff 6888) e 337.5->000 (centro 12.04 px, area 1.041, diff 5117), a mudanca acompanha o giro entre tres-quartos e frontal. Carapaca, patas, baseline e escala permanecem ancorados, sem snap ou pop conspicuo.",
+  "identity_review": "O mesmo tatu-canastra marrom, fofo, de focinho comprido, orelhas grandes e carapaca facetada permanece consistente no ciclo completo.",
+  "math_motif_review": "A grande carapaca violeta com arestas ciano e faces geodesicas triangulares permanece contrastante, conectada ao corpo e legivel nas 16 direcoes.",
+  "transparency_review": "Atlas v2 e despill passam; o fundo esta transparente, e os candidatos a alpha hole correspondem a vazios naturais entre patas, cauda e corpo.",
+  "final_visual_qa": "qa/final-visual-qa.json"
+}

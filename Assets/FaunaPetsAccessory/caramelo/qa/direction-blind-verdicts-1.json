@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair":"horizontal-1","A":"ambiguous","B":"ambiguous","reason":"Ambos encaram quase frontalmente, sem desvio horizontal inequívoco do focinho."},
+    {"pair":"horizontal-2","A":"ambiguous","B":"ambiguous","reason":"As duas faces permanecem frontais; pequenas diferenças nas pupilas não definem esquerda ou direita."},
+    {"pair":"horizontal-3","A":"screen-right","B":"screen-left","reason":"A desloca nariz e olhar à direita; B desloca ambos à esquerda."},
+    {"pair":"horizontal-4","A":"screen-right","B":"screen-left","reason":"A mostra perfil facial direito; B mostra perfil facial esquerdo."},
+    {"pair":"horizontal-5","A":"screen-right","B":"screen-left","reason":"A aponta o focinho à direita; B aponta o focinho à esquerda."},
+    {"pair":"horizontal-6","A":"screen-left","B":"screen-right","reason":"A tem nariz à esquerda do centro da cabeça; B baixa a face para a direita."},
+    {"pair":"horizontal-7","A":"screen-right","B":"screen-left","reason":"A inclina focinho e olhos para baixo à direita; B para baixo à esquerda."},
+    {"pair":"vertical-1","A":"up","B":"down","reason":"A ergue pupilas e focinho; B baixa nitidamente olhos e cabeça."},
+    {"pair":"vertical-2","A":"down","B":"up","reason":"A inclina a face para baixo à direita; B levanta focinho e olhar."},
+    {"pair":"vertical-3","A":"ambiguous","B":"down","reason":"A encara de frente em nível neutro; B baixa olhos e focinho à direita."},
+    {"pair":"vertical-4","A":"ambiguous","B":"up","reason":"A aponta lateralmente à direita sem inclinação vertical clara; B sustenta olhar e focinho elevados."},
+    {"pair":"vertical-5","A":"ambiguous","B":"down","reason":"A permanece frontal e nivelado; B inclina olhos e focinho para baixo à esquerda."},
+    {"pair":"vertical-6","A":"up","B":"ambiguous","reason":"A direciona as pupilas para cima; B mostra perfil esquerdo quase horizontal."},
+    {"pair":"vertical-7","A":"ambiguous","B":"ambiguous","reason":"Ambas leem principalmente como giros à esquerda, sem subida ou descida vertical segura."}
+  ]
+}

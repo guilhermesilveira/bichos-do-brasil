@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "reviewed_by": "parent",
+  "contact_sheet": "qa/contact-sheet.png",
+  "evidence": [
+    "All nine rows preserve the same spotted Brazilian margay identity, long ringed tail, rounded ears, compact scale, and face.",
+    "The deep-blue asymmetrical shoulder mantle and its large moon-phase disk remain attached, stable, and readable in every frame.",
+    "Rightward and leftward gait rows face opposite screen directions with alternating leap and compression cadence.",
+    "Idle, waving, jumping, failed, waiting, running, and review are distinct, complete motions without detached effects or identity drift.",
+    "Chroma fringe in this intermediate contact sheet is deferred to the single final v2 despill pass."
+  ]
+}

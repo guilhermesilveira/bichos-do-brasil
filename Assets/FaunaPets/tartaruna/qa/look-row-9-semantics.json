@@ -1,0 +1,18 @@
+{
+  "row": 9,
+  "directions": ["000", "022.5", "045", "067.5", "090", "112.5", "135", "157.5"],
+  "status": "pass",
+  "checks": {
+    "ordered_clockwise": true,
+    "right_half_arc_preserved": true,
+    "cardinal_000_up": true,
+    "cardinal_090_screen_right": true,
+    "eight_separated_pose_groups": true,
+    "consistent_identity_scale_and_baseline": true
+  },
+  "notes": [
+    "The repaired row keeps every intermediate pose on the viewer-right half of the loop.",
+    "The 112.5, 135, and 157.5 poses progressively lower toward down-right without reversing screen direction.",
+    "Cyan edge spill is deferred to the required final atlas despill pass."
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "ok": true,
+  "file": "Assets/FaunaPetsAccessory/serelepe/final/spritesheet.webp",
+  "format": "WEBP",
+  "mode": "RGBA",
+  "columns": 8,
+  "rows": 9,
+  "sprite_version_number": 1,
+  "width": 1536,
+  "height": 1872,
+  "transparent_rgb_residue_pixels": 0,
+  "errors": [],
+  "warnings": [
+    "idle row 0 column 0 has 125 visible edge pixels contaminated by chroma key #00FF00",
+    "idle row 0 column 1 has 120 visible edge pixels contaminated by chroma key #00FF00",
+    "idle row 0 column 2 has 101 visible edge pixels contaminated by chroma key #00FF00",
+    "idle row 0 column 3 has 118 visible edge pixels contaminated by chroma key #00FF00",
+    "idle row 0 column 4 has 114 visible edge pixels contaminated by chroma key #00FF00",
+    "idle row 0 column 5 has 127 visible edge pixels contaminated by chroma key #00FF00",
+    "running-right row 1 column 0 has 125 visible edge pixels contaminated by chroma key #00FF00",
+    "running-right row 1 column 1 has 130 visible edge pixels contaminated by chroma key #00FF00",
+    "running-right row 1 column 2 has 106 visible edge pixels contaminated by chroma key #00FF00",
+    "running-right row 1 column 3 has 150 visible edge pixels contaminated by chroma key #00FF00",
+    "running-right row 1 column 4 has 130 visible edge pixels contaminated by chroma key #00FF00",
+    "running-right row 1 column 5 has 133 visible edge pixels contaminated by chroma key #00FF00",
+    "running-right row 1 column 6 has 121 visible edge pixels contaminated by chroma key #00FF00",
+    "running-right row 1 column 7 has 119 visible edge pixels contaminated by chroma key #00FF00",
+    "running-left row 2 column 0 has 203 visible edge pixels contaminated by chroma key #00FF00",
+    "running-left row 2 column 1 has 195 visible edge pixels contaminated by chroma key #00FF00",
+    "running-left row 2 column 2 has 188 visible edge pixels contaminated by chroma key #00FF00",
+    "running-left row 2 column 3 has 171 visible edge pixels contaminated by chroma key #00FF00",
+    "running-left row 2 column 4 has 174 visible edge pixels contaminated by chroma key #00FF00",
+    "running-left row 2 column 5 has 165 visible edge pixels contaminated by chroma key #00FF00",
+    "running-left row 2 column 6 has 159 visible edge pixels contaminated by chroma key #00FF00",
+    "running-left row 2 column 7 has 162 visible edge pixels contaminated by chroma key #00FF00",
+    "waving row 3 column 0 has 67 visible edge pixels contaminated by chroma key #00FF00",
+    "waving row 3 column 1 has 65 visible edge pixels contaminated by chroma key #00FF00",
+    "waving row 3 column 2 has 65 visible edge pixels contaminated by chroma key #00FF00",
+    "waving row 3 column 3 has 75 visible edge pixels contaminated by chroma key #00FF00",
+    "jumping row 4 column 0 has 150 visible edge pixels contaminated by chroma key #00FF00",
+    "jumping row 4 column 1 has 118 visible edge pixels contaminated by chroma key #00FF00",
+    "jumping row 4 column 2 has 111 visible edge pixels contaminated by chroma key #00FF00",
+    "jumping row 4 column 3 has 119 visible edge pixels contaminated by chroma key #00FF00",
+    "jumping row 4 column 4 has 132 visible edge pixels contaminated by chroma key #00FF00",
+    "failed row 5 column 0 has 136 visible edge pixels contaminated by chroma key #00FF00",
+    "failed row 5 column 1 has 143 visible edge pixels contaminated by chroma key #00FF00",
+    "failed row 5 column 2 has 124 visible edge pixels contaminated by chroma key #00FF00",
+    "failed row 5 column 3 has 134 visible edge pixels contaminated by chroma key #00FF00",
+    "failed row 5 column 4 has 111 visible edge pixels contaminated by chroma key #00FF00",
+    "failed row 5 column 5 has 132 visible edge pixels contaminated by chroma key #00FF00",
+    "failed row 5 column 6 has 128 visible edge pixels contaminated by chroma key #00FF00",
+    "failed row 5 column 7 has 148 visible edge pixels contaminated by chroma key #00FF00",
+    "waiting row 6 column 0 has 104 visible edge pixels contaminated by chroma key #00FF00",
+    "waiting row 6 column 1 has 106 visible edge pixels contaminated by chroma key #00FF00",
+    "waiting row 6 column 2 has 110 visible edge pixels contaminated by chroma key #00FF00",
+    "waiting row 6 column 3 has 109 visible edge pixels contaminated by chroma key #00FF00",
+    "waiting row 6 column 4 has 120 visible edge pixels contaminated by chroma key #00FF00",
+    "waiting row 6 column 5 has 102 visible edge pixels contaminated by chroma key #00FF00",
+    "running row 7 column 0 has 76 visible edge pixels contaminated by chroma key #00FF00",
+    "running row 7 column 1 has 93 visible edge pixels contaminated by chroma key #00FF00",
+    "running row 7 column 2 has 84 visible edge pixels contaminated by chroma key #00FF00",
+    "running row 7 column 3 has 91 visible edge pixels contaminated by chroma key #00FF00",
+    "running row 7 column 4 has 94 visible edge pixels contaminated by chroma key #00FF00",
+    "running row 7 column 5 has 88 visible edge pixels contaminated by chroma key #00FF00",
+    "review row 8 column 0 has 77 visible edge pixels contaminated by chroma key #00FF00",
+    "review row 8 column 1 has 88 visible edge pixels contaminated by chroma key #00FF00",
+    "review row 8 column 2 has 69 visible edge pixels contaminated by chroma key #00FF00",
+    "review row 8 column 3 has 102 visible edge pixels contaminated by chroma key #00FF00",
+    "review row 8 column 4 has 70 visible edge pixels contaminated by chroma key #00FF00",
+    "review row 8 column 5 has 88 visible edge pixels contaminated by chroma key #00FF00"
+  ],
+  "cells": [
+    {
+      "state": "idle",
+      "row": 0,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 22848,
+      "opaque_chroma_key_pixels": 12,
+      "chroma_fringe_pixels": 125
+    },
+    {
+      "state": "idle",
+      "row": 0,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 22213,
+      "opaque_chroma_key_pixels": 11,
+      "chroma_fringe_pixels": 120
+    },
+    {
+      "state": "idle",
+      "row": 0,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 22980,
+      "opaque_chroma_key_pixels": 6,
+      "chroma_fringe_pixels": 101
+    },
+    {
+      "state": "idle",
+      "row": 0,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 22714,
+      "opaque_chroma_key_pixels": 11,
+      "chroma_fringe_pixels": 118
+    },
+    {
+      "state": "idle",
+      "row": 0,
+      "column": 4,
+      "used": true,
+      "nontransparent_pixels": 22763,
+      "opaque_chroma_key_pixels": 11,
+      "chroma_fringe_pixels": 114
+    },
+    {
+      "state": "idle",
+      "row": 0,
+      "column": 5,
+      "used": true,
+      "nontransparent_pixels": 22606,
+      "opaque_chroma_key_pixels": 14,
+      "chroma_fringe_pixels": 127
+    },
+    {
+      "state": "idle",
+      "row": 0,
+      "column": 6,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "idle",
+      "row": 0,
+      "column": 7,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 17201,
+      "opaque_chroma_key_pixels": 12,
+      "chroma_fringe_pixels": 125
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 19662,
+      "opaque_chroma_key_pixels": 11,
+      "chroma_fringe_pixels": 130
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 18883,
+      "opaque_chroma_key_pixels": 8,
+      "chroma_fringe_pixels": 106
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 19683,
+      "opaque_chroma_key_pixels": 8,
+      "chroma_fringe_pixels": 150
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "column": 4,
+      "used": true,
+      "nontransparent_pixels": 17923,
+      "opaque_chroma_key_pixels": 16,
+      "chroma_fringe_pixels": 130
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "column": 5,
+      "used": true,
+      "nontransparent_pixels": 19731,
+      "opaque_chroma_key_pixels": 11,
+      "chroma_fringe_pixels": 133
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "column": 6,
+      "used": true,
+      "nontransparent_pixels": 19147,
+      "opaque_chroma_key_pixels": 8,
+      "chroma_fringe_pixels": 121
+    },
+    {
+      "state": "running-right",
+      "row": 1,
+      "column": 7,
+      "used": true,
+      "nontransparent_pixels": 19233,
+      "opaque_chroma_key_pixels": 12,
+      "chroma_fringe_pixels": 119
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 21352,
+      "opaque_chroma_key_pixels": 15,
+      "chroma_fringe_pixels": 203
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 23032,
+      "opaque_chroma_key_pixels": 9,
+      "chroma_fringe_pixels": 195
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 22850,
+      "opaque_chroma_key_pixels": 7,
+      "chroma_fringe_pixels": 188
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 22061,
+      "opaque_chroma_key_pixels": 7,
+      "chroma_fringe_pixels": 171
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "column": 4,
+      "used": true,
+      "nontransparent_pixels": 22920,
+      "opaque_chroma_key_pixels": 5,
+      "chroma_fringe_pixels": 174
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "column": 5,
+      "used": true,
+      "nontransparent_pixels": 21142,
+      "opaque_chroma_key_pixels": 6,
+      "chroma_fringe_pixels": 165
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "column": 6,
+      "used": true,
+      "nontransparent_pixels": 22509,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 159
+    },
+    {
+      "state": "running-left",
+      "row": 2,
+      "column": 7,
+      "used": true,
+      "nontransparent_pixels": 21727,
+      "opaque_chroma_key_pixels": 5,
+      "chroma_fringe_pixels": 162
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 23820,
+      "opaque_chroma_key_pixels": 7,
+      "chroma_fringe_pixels": 67
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 23478,
+      "opaque_chroma_key_pixels": 8,
+      "chroma_fringe_pixels": 65
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 23966,
+      "opaque_chroma_key_pixels": 2,
+      "chroma_fringe_pixels": 65
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 23602,
+      "opaque_chroma_key_pixels": 9,
+      "chroma_fringe_pixels": 75
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "column": 4,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "column": 5,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "column": 6,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "waving",
+      "row": 3,
+      "column": 7,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 21571,
+      "opaque_chroma_key_pixels": 18,
+      "chroma_fringe_pixels": 150
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 22090,
+      "opaque_chroma_key_pixels": 18,
+      "chroma_fringe_pixels": 118
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 21689,
+      "opaque_chroma_key_pixels": 12,
+      "chroma_fringe_pixels": 111
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 20980,
+      "opaque_chroma_key_pixels": 12,
+      "chroma_fringe_pixels": 119
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "column": 4,
+      "used": true,
+      "nontransparent_pixels": 21315,
+      "opaque_chroma_key_pixels": 12,
+      "chroma_fringe_pixels": 132
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "column": 5,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "column": 6,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "jumping",
+      "row": 4,
+      "column": 7,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 25006,
+      "opaque_chroma_key_pixels": 14,
+      "chroma_fringe_pixels": 136
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 23883,
+      "opaque_chroma_key_pixels": 24,
+      "chroma_fringe_pixels": 143
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 23411,
+      "opaque_chroma_key_pixels": 12,
+      "chroma_fringe_pixels": 124
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 22806,
+      "opaque_chroma_key_pixels": 22,
+      "chroma_fringe_pixels": 134
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 4,
+      "used": true,
+      "nontransparent_pixels": 23203,
+      "opaque_chroma_key_pixels": 9,
+      "chroma_fringe_pixels": 111
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 5,
+      "used": true,
+      "nontransparent_pixels": 23612,
+      "opaque_chroma_key_pixels": 17,
+      "chroma_fringe_pixels": 132
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 6,
+      "used": true,
+      "nontransparent_pixels": 23324,
+      "opaque_chroma_key_pixels": 14,
+      "chroma_fringe_pixels": 128
+    },
+    {
+      "state": "failed",
+      "row": 5,
+      "column": 7,
+      "used": true,
+      "nontransparent_pixels": 24025,
+      "opaque_chroma_key_pixels": 16,
+      "chroma_fringe_pixels": 148
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 22504,
+      "opaque_chroma_key_pixels": 10,
+      "chroma_fringe_pixels": 104
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 24095,
+      "opaque_chroma_key_pixels": 6,
+      "chroma_fringe_pixels": 106
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 24159,
+      "opaque_chroma_key_pixels": 18,
+      "chroma_fringe_pixels": 110
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 23128,
+      "opaque_chroma_key_pixels": 14,
+      "chroma_fringe_pixels": 109
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "column": 4,
+      "used": true,
+      "nontransparent_pixels": 23479,
+      "opaque_chroma_key_pixels": 11,
+      "chroma_fringe_pixels": 120
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "column": 5,
+      "used": true,
+      "nontransparent_pixels": 23734,
+      "opaque_chroma_key_pixels": 12,
+      "chroma_fringe_pixels": 102
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "column": 6,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "waiting",
+      "row": 6,
+      "column": 7,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 23275,
+      "opaque_chroma_key_pixels": 10,
+      "chroma_fringe_pixels": 76
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 23120,
+      "opaque_chroma_key_pixels": 16,
+      "chroma_fringe_pixels": 93
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 23427,
+      "opaque_chroma_key_pixels": 16,
+      "chroma_fringe_pixels": 84
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 23428,
+      "opaque_chroma_key_pixels": 10,
+      "chroma_fringe_pixels": 91
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "column": 4,
+      "used": true,
+      "nontransparent_pixels": 23443,
+      "opaque_chroma_key_pixels": 18,
+      "chroma_fringe_pixels": 94
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "column": 5,
+      "used": true,
+      "nontransparent_pixels": 23373,
+      "opaque_chroma_key_pixels": 14,
+      "chroma_fringe_pixels": 88
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "column": 6,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "running",
+      "row": 7,
+      "column": 7,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "column": 0,
+      "used": true,
+      "nontransparent_pixels": 19773,
+      "opaque_chroma_key_pixels": 8,
+      "chroma_fringe_pixels": 77
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "column": 1,
+      "used": true,
+      "nontransparent_pixels": 18904,
+      "opaque_chroma_key_pixels": 14,
+      "chroma_fringe_pixels": 88
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "column": 2,
+      "used": true,
+      "nontransparent_pixels": 19087,
+      "opaque_chroma_key_pixels": 12,
+      "chroma_fringe_pixels": 69
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "column": 3,
+      "used": true,
+      "nontransparent_pixels": 20021,
+      "opaque_chroma_key_pixels": 19,
+      "chroma_fringe_pixels": 102
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "column": 4,
+      "used": true,
+      "nontransparent_pixels": 20304,
+      "opaque_chroma_key_pixels": 11,
+      "chroma_fringe_pixels": 70
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "column": 5,
+      "used": true,
+      "nontransparent_pixels": 20094,
+      "opaque_chroma_key_pixels": 18,
+      "chroma_fringe_pixels": 88
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "column": 6,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    },
+    {
+      "state": "review",
+      "row": 8,
+      "column": 7,
+      "used": false,
+      "nontransparent_pixels": 0,
+      "opaque_chroma_key_pixels": 0,
+      "chroma_fringe_pixels": 0
+    }
+  ]
+}

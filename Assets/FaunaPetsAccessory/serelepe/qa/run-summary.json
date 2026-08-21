@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/FaunaPetsAccessory/serelepe",
+  "spritesheet": "Assets/FaunaPetsAccessory/serelepe/final/spritesheet-extended.webp",
+  "validation": "Assets/FaunaPetsAccessory/serelepe/final/validation-extended.json",
+  "chroma_despill": "Assets/FaunaPetsAccessory/serelepe/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/FaunaPetsAccessory/serelepe/qa/contact-sheet-extended.png",
+  "direction_sheet": "Assets/FaunaPetsAccessory/serelepe/qa/look-directions.png",
+  "direction_semantics": "Assets/FaunaPetsAccessory/serelepe/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/FaunaPetsAccessory/serelepe/qa/direction-blind-validation.json",
+  "continuity": "Assets/FaunaPetsAccessory/serelepe/qa/look-continuity.json",
+  "final_visual_qa": "Assets/FaunaPetsAccessory/serelepe/qa/final-visual-qa.json",
+  "package": ".codex/pets/serelepe",
+  "spritesheet_sha256": "54b9cfb41c68d98d1f07d88972dfe1945c66d1e2cf65be5ae7deffab9e87c8d1"
+}

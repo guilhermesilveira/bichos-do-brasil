@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/FaunaPetsAccessory/micolume",
+  "spritesheet": "Assets/FaunaPetsAccessory/micolume/final/spritesheet-extended.webp",
+  "validation": "Assets/FaunaPetsAccessory/micolume/final/validation-extended.json",
+  "chroma_despill": "Assets/FaunaPetsAccessory/micolume/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/FaunaPetsAccessory/micolume/qa/contact-sheet-extended.png",
+  "direction_sheet": "Assets/FaunaPetsAccessory/micolume/qa/look-directions.png",
+  "direction_semantics": "Assets/FaunaPetsAccessory/micolume/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/FaunaPetsAccessory/micolume/qa/direction-blind-validation.json",
+  "continuity": "Assets/FaunaPetsAccessory/micolume/qa/look-continuity.json",
+  "final_visual_qa": "Assets/FaunaPetsAccessory/micolume/qa/final-visual-qa.json",
+  "package": ".codex/pets/micolume",
+  "spritesheet_sha256": "28532c849a14e7f0266ade9f1fa2b3eb1cb9e5ba6b5af45bde7e81047e57bd3c"
+}

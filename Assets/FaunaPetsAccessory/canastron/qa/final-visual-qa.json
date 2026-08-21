@@ -1,0 +1,80 @@
+{
+  "pet": "Canastron",
+  "pass": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "warnings": [
+    "A QA cega marcou ambiguidades apenas em eixos intermediarios: horizontal de 202.5 e vertical de 022.5, 045, 067.5, 112.5, 247.5 e 292.5; a folha rotulada confirma todos os quadrantes sem reversao.",
+    "A fronteira 157.5->180 mede deslocamento de centro de 13.46 px, razao de area 1.091 e diff 6888. Visualmente, a cabeca passa de tres-quartos inferior para frontal inferior, enquanto carapaca, patas, baseline e escala permanecem estaveis; nao ha snap ou pop conspicuo.",
+    "A fronteira 337.5->000 mede deslocamento de centro de 12.04 px, razao de area 1.041 e diff 5117. O deslocamento acompanha a passagem do focinho superior esquerdo para a vista frontal superior, sem salto de carapaca, patas ou baseline.",
+    "Os candidatos a alpha hole correspondem a vazios naturais entre patas, cauda e corpo, nao a furos acidentais no personagem."
+  ],
+  "failures": [],
+  "animation_rows": [
+    {
+      "state": "idle",
+      "verdict": "pass",
+      "reason": "Piscadas e microvariacoes produzem repouso calmo, mantendo corpo, carapaca e motivo geodesico estaveis."
+    },
+    {
+      "state": "running-right",
+      "verdict": "pass",
+      "reason": "O tatu-canastra corre para a direita com passada alternada clara e sem efeitos destacados."
+    },
+    {
+      "state": "running-left",
+      "verdict": "pass",
+      "reason": "O tatu-canastra corre para a esquerda com passada alternada coerente e sem reversao."
+    },
+    {
+      "state": "waving",
+      "verdict": "pass",
+      "reason": "A pata dianteira levantada cria aceno legivel, preservando apoio e silhueta do personagem."
+    },
+    {
+      "state": "jumping",
+      "verdict": "pass",
+      "reason": "Compressao, elevacao das patas e retorno formam salto claro sem sombra, poeira ou elemento solto."
+    },
+    {
+      "state": "failed",
+      "verdict": "pass",
+      "reason": "Cabeca, olhos e postura descem em desalento reconhecivel e se recuperam sem perder identidade."
+    },
+    {
+      "state": "waiting",
+      "verdict": "pass",
+      "reason": "Postura frontal atenta e extensao da pata diferenciam espera de idle com baseline estavel."
+    },
+    {
+      "state": "running",
+      "verdict": "pass",
+      "reason": "Movimentos focados de olhos e cabeca comunicam processamento concentrado, sem corrida literal."
+    },
+    {
+      "state": "review",
+      "verdict": "pass",
+      "reason": "Varredura de olhos, cabeca e focinho comunica revisao de modo distinto e sem deslocamento de registro."
+    }
+  ],
+  "identity": {
+    "verdict": "pass",
+    "reason": "O mesmo tatu-canastra fofo, marrom, de focinho comprido, orelhas grandes e carapaca facetada permanece consistente em todas as linhas e direcoes."
+  },
+  "math_motif": {
+    "verdict": "pass",
+    "reason": "A grande carapaca violeta, dividida por arestas ciano em faces geodesicas triangulares, permanece contrastante e claramente legivel nas nove animacoes e nas 16 direcoes."
+  },
+  "directions": {
+    "verdict": "pass_with_warnings",
+    "reason": "Os quatro cardinais e todos os eixos horizontais exigidos passam; o loop rotulado confirma os 16 passos em ordem, inclusive o 202.5 sutil, sem quadrante oposto ou reversao."
+  },
+  "continuity": {
+    "verdict": "pass_with_warnings",
+    "reason": "Os maiores deslocamentos em 157.5->180 e 337.5->000 decorrem da mudanca natural entre tres-quartos e frontal. Carapaca, patas, baseline e escala permanecem visualmente ancorados, sem snap ou pop conspicuo no tamanho normal."
+  },
+  "transparency": {
+    "verdict": "pass",
+    "reason": "Atlas RGBA v2 1536x2288 validado, despill com ok true, sem chroma opaco ou fringe e com celulas nao usadas transparentes."
+  },
+  "overall_reason": "O Canastron final preserva identidade e motivo matematico imediatamente legivel, possui as nove animacoes padrao e completa as 16 direcoes semanticamente corretas. Os avisos restantes sao ambiguidades intermediarias isoladas ou deslocamentos de perspectiva sem defeito visual conspicuo."
+}

@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/FaunaPetsAccessory/caramelo",
+  "spritesheet": "Assets/FaunaPetsAccessory/caramelo/final/spritesheet-extended.webp",
+  "validation": "Assets/FaunaPetsAccessory/caramelo/final/validation-extended.json",
+  "chroma_despill": "Assets/FaunaPetsAccessory/caramelo/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/FaunaPetsAccessory/caramelo/qa/contact-sheet-extended.png",
+  "direction_sheet": "Assets/FaunaPetsAccessory/caramelo/qa/look-directions.png",
+  "direction_semantics": "Assets/FaunaPetsAccessory/caramelo/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/FaunaPetsAccessory/caramelo/qa/direction-blind-validation.json",
+  "continuity": "Assets/FaunaPetsAccessory/caramelo/qa/look-continuity.json",
+  "final_visual_qa": "Assets/FaunaPetsAccessory/caramelo/qa/final-visual-qa.json",
+  "package": ".codex/pets/caramelo",
+  "spritesheet_sha256": "60010e686924583dda8fe55c84a684be1f658bbe8a1497456d665c20d7201750"
+}

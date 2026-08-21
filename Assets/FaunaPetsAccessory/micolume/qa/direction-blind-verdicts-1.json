@@ -1,0 +1,88 @@
+{
+  "pairs": [
+    {
+      "pair": "horizontal-1",
+      "A": "ambiguous",
+      "B": "screen-right",
+      "reason": "A encara de frente sem desvio horizontal definido; B desloca focinho e pupilas à direita."
+    },
+    {
+      "pair": "horizontal-2",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A projeta a face à direita; B projeta focinho e olhar à esquerda."
+    },
+    {
+      "pair": "horizontal-3",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A mostra perfil facial direito; B mostra perfil facial esquerdo."
+    },
+    {
+      "pair": "horizontal-4",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A tem nariz à direita do centro da cabeça; B tem nariz à esquerda."
+    },
+    {
+      "pair": "horizontal-5",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A aponta focinho e olho à direita; B aponta ambos à esquerda."
+    },
+    {
+      "pair": "horizontal-6",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A exibe perfil esquerdo claro; B exibe perfil direito claro."
+    },
+    {
+      "pair": "horizontal-7",
+      "A": "screen-right",
+      "B": "ambiguous",
+      "reason": "A mantém a face voltada à direita; B olha para baixo quase frontalmente."
+    },
+    {
+      "pair": "vertical-1",
+      "A": "up",
+      "B": "down",
+      "reason": "A ergue olhos e focinho; B baixa nitidamente a face e as pupilas."
+    },
+    {
+      "pair": "vertical-2",
+      "A": "up",
+      "B": "ambiguous",
+      "reason": "A tem pupilas altas e focinho levemente elevado; B lê principalmente como perfil direito nivelado."
+    },
+    {
+      "pair": "vertical-3",
+      "A": "ambiguous",
+      "B": "up",
+      "reason": "A aponta lateralmente à direita sem inclinação vertical clara; B eleva olhar e focinho."
+    },
+    {
+      "pair": "vertical-4",
+      "A": "ambiguous",
+      "B": "ambiguous",
+      "reason": "Ambas apontam principalmente à direita, sem subida ou descida inequívoca."
+    },
+    {
+      "pair": "vertical-5",
+      "A": "ambiguous",
+      "B": "down",
+      "reason": "A encara de frente em nível neutro; B baixa cabeça, pupilas e focinho."
+    },
+    {
+      "pair": "vertical-6",
+      "A": "ambiguous",
+      "B": "down",
+      "reason": "A mostra perfil esquerdo quase horizontal; B inclina olhos e focinho para baixo à esquerda."
+    },
+    {
+      "pair": "vertical-7",
+      "A": "ambiguous",
+      "B": "up",
+      "reason": "A aponta lateralmente à esquerda; B sustenta o focinho e o olhar mais elevados."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "pairs": [
+    {
+      "pair": "horizontal-1",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A’s nose and pupils turn right; B’s raised muzzle points left."
+    },
+    {
+      "pair": "horizontal-2",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A’s face angles right; B’s nose and gaze angle left."
+    },
+    {
+      "pair": "horizontal-3",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A’s profile and nose point left; B’s muzzle and pupils point right."
+    },
+    {
+      "pair": "horizontal-4",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A’s face is clearly left-facing; B’s nose sits right of head center."
+    },
+    {
+      "pair": "horizontal-5",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A’s lowered muzzle angles right; B’s lowered muzzle angles left."
+    },
+    {
+      "pair": "horizontal-6",
+      "A": "ambiguous",
+      "B": "screen-left",
+      "reason": "A looks almost straight down with no definite lateral aim; B’s nose and visible eye point left."
+    },
+    {
+      "pair": "horizontal-7",
+      "A": "ambiguous",
+      "B": "ambiguous",
+      "reason": "Both faces are bowed nearly straight downward, without a definite horizontal direction."
+    },
+    {
+      "pair": "vertical-1",
+      "A": "up",
+      "B": "down",
+      "reason": "A lifts its muzzle and pupils upward; B lowers its head and gaze."
+    },
+    {
+      "pair": "vertical-2",
+      "A": "up",
+      "B": "down",
+      "reason": "A’s pupils sit slightly high in a raised face; B’s nose and pupils aim downward."
+    },
+    {
+      "pair": "vertical-3",
+      "A": "down",
+      "B": "ambiguous",
+      "reason": "A’s head and gaze are lowered; B’s rightward face does not show a definite vertical tilt."
+    },
+    {
+      "pair": "vertical-4",
+      "A": "up",
+      "B": "down",
+      "reason": "A’s muzzle and pupils angle slightly upward; B bows its head and eyes down."
+    },
+    {
+      "pair": "vertical-5",
+      "A": "up",
+      "B": "down",
+      "reason": "A’s nose and pupils point up-left; B’s head and gaze point downward."
+    },
+    {
+      "pair": "vertical-6",
+      "A": "up",
+      "B": "down",
+      "reason": "A’s lifted muzzle and high pupil indicate up; B’s nose and eye line slope down."
+    },
+    {
+      "pair": "vertical-7",
+      "A": "ambiguous",
+      "B": "down",
+      "reason": "A’s left-facing muzzle is approximately level; B’s head and pupils are visibly lowered."
+    }
+  ]
+}

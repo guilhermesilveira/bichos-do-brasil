@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "directions": [
+    {"direction":"000","verdict":"pass","expected":"up","observed":"up","reason":"Eyes and muzzle lift vertically."},
+    {"direction":"022.5","verdict":"pass","expected":"up-right","observed":"up-right","reason":"Nose and pupils shift screen-right while the gaze lifts."},
+    {"direction":"045","verdict":"pass","expected":"up-right","observed":"up-right","reason":"Head turns right and the eyes remain raised."},
+    {"direction":"067.5","verdict":"pass","expected":"up-right","observed":"up-right","reason":"Strong rightward turn with an elevated muzzle."},
+    {"direction":"090","verdict":"pass","expected":"right","observed":"right","reason":"Nose and pupils unmistakably point screen-right."},
+    {"direction":"112.5","verdict":"pass","expected":"down-right","observed":"down-right","reason":"Face points right while the eyes begin lowering."},
+    {"direction":"135","verdict":"pass","expected":"down-right","observed":"down-right","reason":"Right three-quarter head turn with descending muzzle and gaze."},
+    {"direction":"157.5","verdict":"pass","expected":"down-right","observed":"down-right","reason":"Rightward orientation remains clear while head and eyes point strongly down."},
+    {"direction":"180","verdict":"pass","expected":"down","observed":"down","reason":"Symmetric face and eyes point straight downward."},
+    {"direction":"202.5","verdict":"pass","expected":"down-left","observed":"down-left","reason":"Nose and pupils shift left while the gaze remains lowered."},
+    {"direction":"225","verdict":"pass","expected":"down-left","observed":"down-left","reason":"Head turns left while eyes and muzzle point down."},
+    {"direction":"247.5","verdict":"pass","expected":"down-left","observed":"down-left","reason":"Strong leftward turn retains a lowered gaze."},
+    {"direction":"270","verdict":"pass","expected":"left","observed":"left","reason":"Profile, nose, and pupils unmistakably point screen-left."},
+    {"direction":"292.5","verdict":"pass","expected":"up-left","observed":"up-left","reason":"Face points left while the eyes begin rising."},
+    {"direction":"315","verdict":"pass","expected":"up-left","observed":"up-left","reason":"Leftward turn remains clear while muzzle and eyes lift."},
+    {"direction":"337.5","verdict":"pass","expected":"up-left","observed":"up-left","reason":"Leftward cue remains visible while head and gaze are strongly raised."}
+  ],
+  "checks": {
+    "hard_cardinal_gates_passed": true,
+    "clockwise_order_preserved": true,
+    "blind_majority_validation_passed": true,
+    "no_failed_directions": true
+  },
+  "review_notes": [
+    "All three blind reviewers agreed on every direction and the blind validator reported no warnings.",
+    "Metric-only continuity warnings at 067.5 to 090, 157.5 to 180, and 337.5 to 000 were visually reviewed with no snap, clipping, identity change, or semantic reversal."
+  ]
+}

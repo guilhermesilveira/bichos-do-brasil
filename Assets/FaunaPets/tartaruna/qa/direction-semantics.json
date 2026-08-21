@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "cardinals": {
+    "000": "up",
+    "090": "screen-right",
+    "180": "down",
+    "270": "screen-left"
+  },
+  "checks": {
+    "hard_cardinal_gates_passed": true,
+    "clockwise_order_preserved": true,
+    "right_half_row_preserved": true,
+    "left_half_row_preserved": true,
+    "blind_majority_validation_passed": true,
+    "no_unconfirmed_directions": true
+  },
+  "review_notes": [
+    "All three blind reviewers agreed on every hard cardinal gate.",
+    "The only blind warning is the subtle horizontal component of 337.5; its required upward component passed unanimously and it remains one coherent step before 000.",
+    "Continuity metric warnings correspond to natural leg and shell negative spaces or stronger pitch changes; visual review found no detached pieces or missing anatomy."
+  ]
+}

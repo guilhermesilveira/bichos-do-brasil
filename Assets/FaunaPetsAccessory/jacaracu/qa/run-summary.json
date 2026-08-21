@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/FaunaPetsAccessory/jacaracu",
+  "spritesheet": "Assets/FaunaPetsAccessory/jacaracu/final/spritesheet-extended.webp",
+  "validation": "Assets/FaunaPetsAccessory/jacaracu/final/validation-extended.json",
+  "chroma_despill": "Assets/FaunaPetsAccessory/jacaracu/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/FaunaPetsAccessory/jacaracu/qa/contact-sheet-extended.png",
+  "direction_sheet": "Assets/FaunaPetsAccessory/jacaracu/qa/look-directions.png",
+  "direction_semantics": "Assets/FaunaPetsAccessory/jacaracu/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/FaunaPetsAccessory/jacaracu/qa/direction-blind-validation.json",
+  "continuity": "Assets/FaunaPetsAccessory/jacaracu/qa/look-continuity.json",
+  "final_visual_qa": "Assets/FaunaPetsAccessory/jacaracu/qa/final-visual-qa.json",
+  "package": ".codex/pets/jacaracu",
+  "spritesheet_sha256": "50e920d2c70aebb00f6018b9718defb6c9d6f53a5757ca896a3bf629ddd78bb7"
+}

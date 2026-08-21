@@ -1,0 +1,156 @@
+{
+  "ok": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "artifact": "qa/look-directions.png",
+  "directions": [
+    {
+      "direction": "000",
+      "expected": "up",
+      "observed": "up",
+      "verdict": "pass",
+      "horizontal_axis": "Neutro frontal.",
+      "vertical_axis": "Bico, pupilas e cabeca apontam inequivocamente para cima.",
+      "reason": "Cardinal superior confirmado pela QA cega."
+    },
+    {
+      "direction": "022.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e olho iniciam giro para a direita.",
+      "vertical_axis": "Cabeca e bico permanecem elevados.",
+      "reason": "Primeiro passo superior direito claro e com escala coerente em relacao a 000."
+    },
+    {
+      "direction": "045",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "horizontal_axis": "Perfil, bico e olho apontam para a direita.",
+      "vertical_axis": "Bico permanece inclinado para cima.",
+      "reason": "Quadrante superior direito inequivoco."
+    },
+    {
+      "direction": "067.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e face apontam claramente para a direita.",
+      "vertical_axis": "Elevacao residual permanece visivel antes de 090.",
+      "reason": "Passo superior direito confirmado nos dois eixos pela QA cega."
+    },
+    {
+      "direction": "090",
+      "expected": "right",
+      "observed": "right",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e perfil apontam horizontalmente para a direita.",
+      "vertical_axis": "Neutro.",
+      "reason": "Cardinal direito confirmado pela QA cega."
+    },
+    {
+      "direction": "112.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e olho permanecem a direita.",
+      "vertical_axis": "Cabeca e bico iniciam inclinacao para baixo.",
+      "reason": "Primeiro passo inferior direito claro."
+    },
+    {
+      "direction": "135",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "horizontal_axis": "Perfil e bico apontam para a direita.",
+      "vertical_axis": "Cabeca, pupila e bico apontam claramente para baixo.",
+      "reason": "Quadrante inferior direito inequivoco."
+    },
+    {
+      "direction": "157.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "horizontal_axis": "Desvio direito permanece visivel na vista quase frontal.",
+      "vertical_axis": "Cabeca e bico estao claramente baixos.",
+      "reason": "Ultimo passo inferior direito confirmado pela QA cega; chega a 180 sem snap conspicuo."
+    },
+    {
+      "direction": "180",
+      "expected": "down",
+      "observed": "down",
+      "verdict": "pass",
+      "horizontal_axis": "Neutro frontal.",
+      "vertical_axis": "Bico, pupilas e cabeca apontam inequivocamente para baixo.",
+      "reason": "Cardinal inferior confirmado pela QA cega."
+    },
+    {
+      "direction": "202.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e olho iniciam giro para a esquerda.",
+      "vertical_axis": "Cabeca e bico permanecem baixos.",
+      "reason": "Primeiro passo inferior esquerdo claro e com registro coerente em relacao a 180."
+    },
+    {
+      "direction": "225",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "horizontal_axis": "Perfil e bico apontam para a esquerda.",
+      "vertical_axis": "Cabeca e bico permanecem inclinados para baixo.",
+      "reason": "Quadrante inferior esquerdo inequivoco."
+    },
+    {
+      "direction": "247.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "warning",
+      "horizontal_axis": "Bico e perfil apontam claramente para a esquerda.",
+      "vertical_axis": "Componente inferior e sutil ao se aproximar de 270 e ficou ambiguo isoladamente na QA cega.",
+      "reason": "A folha rotulada e a sequencia 225->247.5->270 confirmam baixo-esquerda sem reversao."
+    },
+    {
+      "direction": "270",
+      "expected": "left",
+      "observed": "left",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e perfil apontam horizontalmente para a esquerda.",
+      "vertical_axis": "Neutro.",
+      "reason": "Cardinal esquerdo confirmado pela QA cega."
+    },
+    {
+      "direction": "292.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Bico e olho permanecem a esquerda.",
+      "vertical_axis": "Cabeca e bico iniciam inclinacao para cima.",
+      "reason": "Primeiro passo superior esquerdo claro."
+    },
+    {
+      "direction": "315",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Perfil e bico apontam para a esquerda.",
+      "vertical_axis": "Cabeca e bico estao claramente elevados.",
+      "reason": "Quadrante superior esquerdo inequivoco."
+    },
+    {
+      "direction": "337.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "horizontal_axis": "Desvio esquerdo permanece visivel antes de fechar em 000.",
+      "vertical_axis": "Cabeca e bico apontam claramente para cima.",
+      "reason": "Ultimo passo superior esquerdo confirmado pela QA cega e com escala coerente ao fechar o loop."
+    }
+  ],
+  "continuity_review": "Passa com avisos: 337.5->000, 000->022.5 e 180->202.5 agora mantem area e registro; 157.5->180 conserva uma mudanca de perspectiva de 13.4% de area e 7.6 px, mas sem snap conspicuo no tamanho normal.",
+  "identity_review": "O mesmo sabia-laranjeira fofo, com peito laranja, cabeca marrom, bico amarelo, olhos grandes e pernas finas permanece consistente no ciclo.",
+  "math_motif_review": "A asa indigo com senoide branca larga permanece grande, contrastante e claramente legivel nas 16 direcoes.",
+  "transparency_review": "Atlas v2 e despill passam; o fundo esta transparente e os candidatos a alpha hole correspondem a vazios naturais entre membros e corpo.",
+  "final_visual_qa": "qa/final-visual-qa.json"
+}

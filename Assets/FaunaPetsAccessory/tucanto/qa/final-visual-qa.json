@@ -1,0 +1,80 @@
+{
+  "pet": "Tucanto",
+  "pass": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "warnings": [
+    "A QA cega marcou ambiguidades apenas em eixos intermediarios: horizontal de 157.5 e vertical de 067.5 e 247.5; a folha rotulada confirma os tres quadrantes sem reversao.",
+    "Os deslocamentos metricos maiores decorrem principalmente do arco do bico comprido. Patas, torso e baseline permanecem ancorados, sem snap conspicuo no tamanho normal.",
+    "A transicao 337.5->000 aumenta a area aparente em 30% ao passar de tres-quartos para frontal; a mudanca de perspectiva e visivel, mas coerente com o giro do bico e sem pop de registro ou escala do torso.",
+    "Os GIFs de previews antecedem a reparacao direcional, mas representam corretamente as nove linhas padrao, que nao foram alteradas; o atlas estendido e a folha direcional atuais confirmam a reparacao."
+  ],
+  "failures": [],
+  "animation_rows": [
+    {
+      "state": "idle",
+      "verdict": "pass",
+      "reason": "Piscadas sutis produzem microvariacao calma com corpo, bico e astrolabio estaveis."
+    },
+    {
+      "state": "running-right",
+      "verdict": "pass",
+      "reason": "O tucano aponta e caminha para a direita com passada alternada, sem efeitos destacados."
+    },
+    {
+      "state": "running-left",
+      "verdict": "pass",
+      "reason": "O tucano aponta e caminha para a esquerda com passada alternada e sem reversao."
+    },
+    {
+      "state": "waving",
+      "verdict": "pass",
+      "reason": "A asa levantada produz aceno claro sem linhas de movimento, brilho ou elementos soltos."
+    },
+    {
+      "state": "jumping",
+      "verdict": "pass",
+      "reason": "Flexao, elevacao das patas e retorno formam salto legivel sem sombra, poeira ou impacto."
+    },
+    {
+      "state": "failed",
+      "verdict": "pass",
+      "reason": "Palpebras, cabeca e bico descem progressivamente e se recuperam mantendo identidade."
+    },
+    {
+      "state": "waiting",
+      "verdict": "pass",
+      "reason": "Inclinacao da cabeca e asa estendida criam postura expectante distinta de idle."
+    },
+    {
+      "state": "running",
+      "verdict": "pass",
+      "reason": "Olhos, palpebras e pequenos movimentos de cabeca comunicam processamento concentrado sem corrida literal."
+    },
+    {
+      "state": "review",
+      "verdict": "pass",
+      "reason": "Varredura vertical e lateral de olhos, cabeca e bico comunica revisao com baseline estavel."
+    }
+  ],
+  "identity": {
+    "verdict": "pass",
+    "reason": "O mesmo tucano-toco fofo, preto e branco, de olho azul, bico laranja com ponta preta e patas azuladas permanece consistente em todas as linhas."
+  },
+  "math_motif": {
+    "verdict": "pass",
+    "reason": "O astrolabio dourado, grande, circular e integrado fisicamente a base do bico permanece contrastante e imediatamente reconhecivel em todas as animacoes e direcoes."
+  },
+  "directions": {
+    "verdict": "pass_with_warnings",
+    "reason": "Os quatro cardinais sao inequivocos; 202.5 aponta claramente para baixo-esquerda, 337.5 para cima-esquerda e o loop nao contem quadrante oposto ou reversao."
+  },
+  "continuity": {
+    "verdict": "pass_with_warnings",
+    "reason": "As metricas respondem ao grande alcance do bico e a perspectiva frontal/lateral. Patas e torso permanecem estaveis, sem corte, salto de baseline, quebra de identidade ou pop conspicuo."
+  },
+  "transparency": {
+    "verdict": "pass",
+    "reason": "Atlas RGBA v2 1536x2288 validado, despill com ok true, sem chroma opaco ou fringe e com celulas nao usadas transparentes."
+  },
+  "overall_reason": "O Tucanto reparado preserva identidade e motivo matematico claro, possui nove animacoes legiveis e completa as 16 direcoes com 202.5 e 337.5 corretos. Os avisos restantes sao intermediarios ou explicados pelo arco natural do bico."
+}

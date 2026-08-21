@@ -1,0 +1,5 @@
+Edit the complete repaired Tucanto row as one coherent strip, preserving its correct viewer-left direction arc.
+
+Replace the 247.5 and 270 pose families with compact three-quarter-left views that use strong natural perspective foreshortening. Shorten the visible bill reach by roughly 20-25% compared with the edit target, bringing the black tip much closer to the planted body's center while keeping the bill unmistakably aimed toward the image-left edge. The 247.5 bill is down-left and the 270 bill is horizontal-left. Make the rigid head, bill and fused astrolabe sit closer above the feet anchor; keep at least generous green padding beyond the bill tip. Preserve 180, 202.5, 225 and 292.5-337.5 directions, and preserve all eight bodies' scale, feet, baseline, spacing and identity.
+
+The astrolabe remains the same thick gold cross-axis and tilted orbit fused into the bill base and foreshortens with it. Output all eight complete separated poses on flat pure #00FF00. No crop, overlap, text, guides, shadows, scenery, detached effects, whole-body rotation, direction reversal, restyling or body scaling.

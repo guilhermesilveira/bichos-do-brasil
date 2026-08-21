@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair":"horizontal-1","A":"screen-right","B":"screen-left","reason":"Nose tips and pupils aim toward their respective screen sides."},
+    {"pair":"horizontal-2","A":"screen-left","B":"screen-right","reason":"Turned muzzle and pupil placement clearly aim left for A and right for B."},
+    {"pair":"horizontal-3","A":"screen-right","B":"screen-left","reason":"A's nose projects right of head center; B's projects left."},
+    {"pair":"horizontal-4","A":"screen-right","B":"screen-left","reason":"Side-facing muzzle and visible eye orientation show opposite horizontal aims."},
+    {"pair":"horizontal-5","A":"screen-right","B":"screen-left","reason":"Lowered heads still have definite right-facing and left-facing nose tips."},
+    {"pair":"horizontal-6","A":"screen-left","B":"screen-right","reason":"Downturned muzzles and pupils point left in A and right in B."},
+    {"pair":"horizontal-7","A":"screen-right","B":"screen-left","reason":"Despite downward tilt, nose placement clearly separates right from left."},
+    {"pair":"vertical-1","A":"up","B":"down","reason":"A has raised pupils and muzzle; B bows the face and eyes downward."},
+    {"pair":"vertical-2","A":"up","B":"down","reason":"A's nose and pupils lift above center; B's head and gaze drop."},
+    {"pair":"vertical-3","A":"down","B":"up","reason":"A's eyelids, pupils, and muzzle angle downward; B's face lifts."},
+    {"pair":"vertical-4","A":"down","B":"up","reason":"A's pupils and nose sit on a lowered facial aim; B's pupils and muzzle rise."},
+    {"pair":"vertical-5","A":"up","B":"down","reason":"A raises the muzzle and pupils; B lowers both toward the ground."},
+    {"pair":"vertical-6","A":"down","B":"up","reason":"A's bowed head and low pupils indicate down; B's raised nose indicates up."},
+    {"pair":"vertical-7","A":"up","B":"down","reason":"A's pupil and muzzle line rises; B's pupil and nose line slopes downward."}
+  ]
+}

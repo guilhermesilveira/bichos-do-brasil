@@ -1,0 +1,80 @@
+{
+  "pet": "Sabiare",
+  "pass": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "warnings": [
+    "A QA cega marcou apenas o eixo vertical intermediario de 247.5 como ambiguo; a folha rotulada confirma baixo-esquerda pela inclinacao residual do bico e pela progressao entre 225 e 270.",
+    "157.5->180 ainda muda 13.4% de area e 7.6 px de centro ao passar de tres-quartos para frontal; no tamanho normal a escala corporal permanece coerente e a transicao nao produz snap conspicuo.",
+    "000->022.5 e 337.5->000 mantem area praticamente constante; os diffs maiores refletem troca de perspectiva frontal/lateral, sem pop de escala, baseline ou identidade.",
+    "Os candidatos a alpha holes correspondem aos vazios naturais entre pernas, corpo, cauda e asa, nao a buracos acidentais na silhueta preenchida."
+  ],
+  "failures": [],
+  "animation_rows": [
+    {
+      "state": "idle",
+      "verdict": "pass",
+      "reason": "Piscadas sutis criam microvariacao calma com corpo, asa e patas estaveis."
+    },
+    {
+      "state": "running-right",
+      "verdict": "pass",
+      "reason": "O passaro aponta e se desloca para a direita com passada alternada, sem efeitos destacados."
+    },
+    {
+      "state": "running-left",
+      "verdict": "pass",
+      "reason": "O passaro aponta e se desloca para a esquerda com passada alternada e sem reversao."
+    },
+    {
+      "state": "waving",
+      "verdict": "pass",
+      "reason": "A asa sobe e retorna em aceno inequivoco, sem marcas de movimento ou elementos soltos."
+    },
+    {
+      "state": "jumping",
+      "verdict": "pass",
+      "reason": "Flexao e elevacao das patas formam salto legivel sem sombra, poeira ou marca de impacto."
+    },
+    {
+      "state": "failed",
+      "verdict": "pass",
+      "reason": "Palpebras, cabeca e postura descem progressivamente e se recuperam mantendo a identidade."
+    },
+    {
+      "state": "waiting",
+      "verdict": "pass",
+      "reason": "Cabeca inclinada, bico entreaberto e giro expectante diferenciam espera de idle."
+    },
+    {
+      "state": "running",
+      "verdict": "pass",
+      "reason": "Olhos, testa e pequenos giros de cabeca comunicam processamento concentrado sem corrida literal."
+    },
+    {
+      "state": "review",
+      "verdict": "pass",
+      "reason": "Varredura vertical e lateral de olhos, cabeca e bico comunica revisao com baseline estavel."
+    }
+  ],
+  "identity": {
+    "verdict": "pass",
+    "reason": "O mesmo sabia-laranjeira fofo, de peito laranja, cabeca marrom, bico amarelo, pernas finas e olhos grandes permanece consistente em todas as linhas."
+  },
+  "math_motif": {
+    "verdict": "pass",
+    "reason": "A asa indigo com uma senoide branca ampla, grossa e contrastante permanece imediatamente reconhecivel nas nove animacoes e nas 16 direcoes."
+  },
+  "directions": {
+    "verdict": "pass_with_warnings",
+    "reason": "Os quatro cardinais sao inequivocos, os 16 quadros ocupam os quadrantes corretos e a unica ambiguidade cega e intermediaria, sem reversao."
+  },
+  "continuity": {
+    "verdict": "pass_with_warnings",
+    "reason": "As fronteiras reparadas preservam escala e registro. O residual 157.5->180 e uma mudanca coerente de tres-quartos para frontal, sem pop conspicuo no tamanho normal."
+  },
+  "transparency": {
+    "verdict": "pass",
+    "reason": "Atlas RGBA v2 1536x2288 validado, despill com ok true, sem chroma opaco ou fringe e com celulas nao usadas transparentes."
+  },
+  "overall_reason": "O Sabiare reparado preserva identidade e motivo matematico claro, possui nove animacoes legiveis e completa um loop direcional semanticamente correto e visualmente continuo."
+}

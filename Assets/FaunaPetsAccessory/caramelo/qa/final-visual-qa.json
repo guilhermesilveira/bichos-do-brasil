@@ -1,0 +1,80 @@
+{
+  "pet": "Caramelo",
+  "pass": true,
+  "reviewer_mode": "independent label-aware final visual review",
+  "warnings": [
+    "A QA cega marcou apenas ambiguidades intermediarias em 022.5, 045, 112.5, 225, 247.5, 315 e 337.5; a folha rotulada confirma a progressao horaria e nenhum quadro entra no quadrante oposto.",
+    "A transicao 157.5->180 desloca o centro em 8.5 px, e 270->292.5 e 337.5->000 sao outliers metricos; visualmente as mudancas sao de perspectiva e inclinacao da cabeca, sem snap conspicuo ou quebra de identidade.",
+    "qa/contact-sheet.png e os GIFs de preview antecedem a correcao final do salto; qa/contact-sheet-extended.png e os cinco frames atuais de jumping confirmam compressao, elevacao e pouso corretos no atlas final.",
+    "O disco dourado permanece imediatamente reconhecivel nos perfis, embora os oito setores fiquem parcialmente oclusos ou menos contaveis em alguns angulos laterais."
+  ],
+  "failures": [],
+  "animation_rows": [
+    {
+      "state": "idle",
+      "verdict": "pass",
+      "reason": "Piscadas e pequenas mudancas de expressao criam microvariacao calma com corpo e arnes estaveis."
+    },
+    {
+      "state": "running-right",
+      "verdict": "pass",
+      "reason": "O cachorro aponta e se desloca para a direita com passada alternada, sem poeira ou linhas de movimento."
+    },
+    {
+      "state": "running-left",
+      "verdict": "pass",
+      "reason": "O cachorro aponta e se desloca para a esquerda com passada alternada e sem reversao."
+    },
+    {
+      "state": "waving",
+      "verdict": "pass",
+      "reason": "A pata dianteira produz um aceno inequivoco sem marcas de movimento ou efeitos destacados."
+    },
+    {
+      "state": "jumping",
+      "verdict": "pass",
+      "reason": "Os frames atuais mostram agachamento, duas alturas de voo, descida e pouso; stable-slots preserva a trajetoria vertical sem pop de escala."
+    },
+    {
+      "state": "failed",
+      "verdict": "pass",
+      "reason": "Orelhas, cabeca, olhos e postura desabam e se recuperam progressivamente, mantendo a identidade."
+    },
+    {
+      "state": "waiting",
+      "verdict": "pass",
+      "reason": "Pata levantada, cabeca inclinada e expressao expectante diferenciam espera de idle."
+    },
+    {
+      "state": "running",
+      "verdict": "pass",
+      "reason": "Mudancas de olhos, testa, cabeca e pata comunicam processamento concentrado sem corrida literal."
+    },
+    {
+      "state": "review",
+      "verdict": "pass",
+      "reason": "Varredura de olhos e cabeca para baixo e para os lados comunica revisao com baseline estavel."
+    }
+  ],
+  "identity": {
+    "verdict": "pass",
+    "reason": "O mesmo vira-lata caramelo fofo, laranja, de olhos grandes, orelhas caidas, ponta da cauda creme e arnes turquesa permanece consistente em todas as linhas."
+  },
+  "math_motif": {
+    "verdict": "pass",
+    "reason": "O arnes turquesa e o grande disco dourado radial de oito setores sao claros, contrastantes e recorrentes; a perspectiva lateral reduz a contagem, mas nao a leitura do motivo."
+  },
+  "directions": {
+    "verdict": "pass_with_warnings",
+    "reason": "Os quatro cardinais sao inequivocos e passaram a QA cega; o loop rotulado confirma os quadrantes de todos os intermediarios sem reversao."
+  },
+  "continuity": {
+    "verdict": "pass_with_warnings",
+    "reason": "Nao ha corte, sobreposicao, salto de baseline, identidade quebrada ou escala incoerente. Os avisos metricos correspondem a mudancas naturais de perspectiva visiveis como passos ordenados."
+  },
+  "transparency": {
+    "verdict": "pass",
+    "reason": "Atlas RGBA v2 1536x2288 validado, despill com ok true, sem chroma opaco ou fringe e com celulas nao usadas transparentes."
+  },
+  "overall_reason": "O Caramelo preserva identidade e motivo matematico claro, possui nove animacoes semanticamente distintas e completa as 16 direcoes com cardinais corretos. As ambiguidades restantes sao sutis e intermediarias."
+}

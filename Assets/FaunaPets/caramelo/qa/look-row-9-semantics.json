@@ -1,0 +1,17 @@
+{
+  "row": 9,
+  "reviewed_at_pet_size": true,
+  "hard_failure": false,
+  "directions": [
+    {"degree": "000", "expected": "up", "verdict": "pass", "reason": "front-facing head with both pupils above center and lifted chin"},
+    {"degree": "022.5", "expected": "up-right", "verdict": "pass", "reason": "pupils remain high while muzzle begins moving screen-right"},
+    {"degree": "045", "expected": "up-right", "verdict": "pass", "reason": "head and pupils advance screen-right with an upward eye cue"},
+    {"degree": "067.5", "expected": "up-right", "verdict": "pass", "reason": "near-right profile preserves slightly raised gaze"},
+    {"degree": "090", "expected": "right", "verdict": "pass", "reason": "nose and pupils are unmistakably screen-right"},
+    {"degree": "112.5", "expected": "down-right", "verdict": "warning", "reason": "rightward axis is strong; downward cue is subtle at pet size"},
+    {"degree": "135", "expected": "down-right", "verdict": "warning", "reason": "right profile and ordered loop are coherent; vertical cue remains subtle"},
+    {"degree": "157.5", "expected": "down-right", "verdict": "warning", "reason": "rightward axis remains correct and pose is one continuous step before down"}
+  ],
+  "continuity": "pass: stable paws, scale, chest marking, tail attachment, and progressive head turn",
+  "review_notes": "Warnings are intermediate vertical subtlety only; there is no wrong quadrant, reversal, clipping, registration jump, or identity drift."
+}

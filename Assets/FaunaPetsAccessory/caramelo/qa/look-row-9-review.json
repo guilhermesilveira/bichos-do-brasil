@@ -1,0 +1,5 @@
+{
+  "ok": true,
+  "directions": ["000", "022.5", "045", "067.5", "090", "112.5", "135", "157.5"],
+  "note": "Progressão horária uniforme de cima até baixo-direita; 000 e 090 são inequívocos, diagonais não revertem, e escala, baseline, peitoral e disco de oito setores permanecem estáveis."
+}

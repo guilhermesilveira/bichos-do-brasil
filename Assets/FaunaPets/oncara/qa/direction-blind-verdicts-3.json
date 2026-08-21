@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair":"horizontal-1","A":"screen-right","B":"screen-left","reason":"A muzzle and pupils point right; B muzzle and pupils point left."},
+    {"pair":"horizontal-2","A":"screen-left","B":"screen-right","reason":"A nose projects left; B nose projects right."},
+    {"pair":"horizontal-3","A":"screen-right","B":"screen-left","reason":"A face and eye aim right; B face and eye aim left."},
+    {"pair":"horizontal-4","A":"screen-right","B":"screen-left","reason":"A muzzle points right; B muzzle points left."},
+    {"pair":"horizontal-5","A":"screen-right","B":"screen-left","reason":"A nose and pupil aim right; B nose and pupil aim left."},
+    {"pair":"horizontal-6","A":"screen-left","B":"screen-right","reason":"A lowered muzzle turns left; B lowered muzzle turns right."},
+    {"pair":"horizontal-7","A":"screen-right","B":"screen-left","reason":"A bowed face aims right; B bowed face aims left."},
+    {"pair":"vertical-1","A":"up","B":"down","reason":"A chin and pupils lift upward; B head and eyes bow downward."},
+    {"pair":"vertical-2","A":"up","B":"down","reason":"A raised muzzle and pupils look up; B muzzle and gaze drop down."},
+    {"pair":"vertical-3","A":"down","B":"up","reason":"A head and eye angle downward; B chin and eye lift upward."},
+    {"pair":"vertical-4","A":"down","B":"up","reason":"A pupil and muzzle angle slightly down; B pupil and muzzle angle up."},
+    {"pair":"vertical-5","A":"up","B":"down","reason":"A chin and gaze lift; B forehead, muzzle, and gaze tilt down."},
+    {"pair":"vertical-6","A":"down","B":"up","reason":"A muzzle and pupil dip down; B muzzle and pupil lift up."},
+    {"pair":"vertical-7","A":"up","B":"down","reason":"A nose and eye angle upward; B nose and eye angle downward."}
+  ]
+}

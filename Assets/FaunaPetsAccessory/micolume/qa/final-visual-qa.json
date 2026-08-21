@@ -1,0 +1,172 @@
+{
+  "pet": "Micolume",
+  "pass": true,
+  "warnings": [
+    "Blind QA marcou ambiguidades apenas em direções intermediárias: 067.5, 112.5, 135, 157.5, 202.5, 247.5, 315 e 337.5; a folha rotulada confirma progressão contínua e nenhum quadrante principal errado.",
+    "A transição 337.5→000 tem mudança métrica maior de centro e área; visualmente corresponde à juba abrindo na vista frontal e não produz pop grande.",
+    "As detecções de alpha holes correspondem aos espaços naturais entre membros, corpo e cauda; não há buracos visíveis no corpo."
+  ],
+  "failures": [],
+  "animation_rows": [
+    {
+      "state": "idle",
+      "verdict": "pass",
+      "reason": "Respiração e piscadas sutis, corpo e cauda estáveis."
+    },
+    {
+      "state": "running-right",
+      "verdict": "pass",
+      "reason": "Deslocamento inequivocamente para a direita, passada alternada e escala consistente."
+    },
+    {
+      "state": "running-left",
+      "verdict": "pass",
+      "reason": "Deslocamento inequivocamente para a esquerda, passada alternada e sem reversão."
+    },
+    {
+      "state": "waving",
+      "verdict": "pass",
+      "reason": "Aceno legível pelo braço, sem marcas ou efeitos destacados."
+    },
+    {
+      "state": "jumping",
+      "verdict": "pass",
+      "reason": "Compressão, elevação e retorno formam salto claro sem sombra ou impacto artificial."
+    },
+    {
+      "state": "failed",
+      "verdict": "pass",
+      "reason": "Cabeça e corpo desabam progressivamente e recuperam, mantendo identidade."
+    },
+    {
+      "state": "waiting",
+      "verdict": "pass",
+      "reason": "Braço estendido e expressão expectante distinguem espera de idle."
+    },
+    {
+      "state": "running",
+      "verdict": "pass",
+      "reason": "Gestos de mãos e olhar comunicam processamento, sem corrida literal."
+    },
+    {
+      "state": "review",
+      "verdict": "pass",
+      "reason": "Inclinação e varredura de cabeça/olhos comunicam revisão com silhueta estável."
+    }
+  ],
+  "directions": [
+    {
+      "direction": "000",
+      "expected": "up",
+      "verdict": "pass",
+      "reason": "Olhos, focinho e cabeça apontam claramente para cima; gate cardinal cego passou."
+    },
+    {
+      "direction": "022.5",
+      "expected": "up-right",
+      "verdict": "pass",
+      "reason": "Olhar alto com início de giro para a direita."
+    },
+    {
+      "direction": "045",
+      "expected": "up-right",
+      "verdict": "pass",
+      "reason": "Cabeça e olhos ocupam claramente o quadrante superior direito."
+    },
+    {
+      "direction": "067.5",
+      "expected": "up-right",
+      "verdict": "warning",
+      "reason": "Direita é clara; componente vertical é sutil no teste cego, mas a progressão rotulada é coerente."
+    },
+    {
+      "direction": "090",
+      "expected": "right",
+      "verdict": "pass",
+      "reason": "Perfil e olhos apontam inequivocamente para a direita; gate cardinal cego passou."
+    },
+    {
+      "direction": "112.5",
+      "expected": "down-right",
+      "verdict": "warning",
+      "reason": "Direita é clara e a descida inicia suavemente; eixo vertical ficou sutil no teste cego."
+    },
+    {
+      "direction": "135",
+      "expected": "down-right",
+      "verdict": "warning",
+      "reason": "Quadrante direito e sequência descendente são coerentes, embora o eixo vertical isolado seja sutil."
+    },
+    {
+      "direction": "157.5",
+      "expected": "down-right",
+      "verdict": "warning",
+      "reason": "Continua à direita e chega suavemente ao 180; componente descendente isolado foi ambíguo."
+    },
+    {
+      "direction": "180",
+      "expected": "down",
+      "verdict": "pass",
+      "reason": "Olhos e cabeça apontam claramente para baixo; gate cardinal cego passou."
+    },
+    {
+      "direction": "202.5",
+      "expected": "down-left",
+      "verdict": "warning",
+      "reason": "Descida é clara e o giro à esquerda aparece na sequência; eixo horizontal isolado foi ambíguo."
+    },
+    {
+      "direction": "225",
+      "expected": "down-left",
+      "verdict": "pass",
+      "reason": "Cabeça, focinho e olhos ocupam claramente o quadrante inferior esquerdo."
+    },
+    {
+      "direction": "247.5",
+      "expected": "down-left",
+      "verdict": "warning",
+      "reason": "Esquerda é clara; componente vertical ficou sutil, sem reversão do arco."
+    },
+    {
+      "direction": "270",
+      "expected": "left",
+      "verdict": "pass",
+      "reason": "Perfil e olhos apontam inequivocamente para a esquerda; gate cardinal cego passou."
+    },
+    {
+      "direction": "292.5",
+      "expected": "up-left",
+      "verdict": "pass",
+      "reason": "Giro esquerdo e elevação são legíveis."
+    },
+    {
+      "direction": "315",
+      "expected": "up-left",
+      "verdict": "warning",
+      "reason": "Esquerda é clara e a elevação progride; eixo vertical isolado ficou sutil."
+    },
+    {
+      "direction": "337.5",
+      "expected": "up-left",
+      "verdict": "warning",
+      "reason": "Pose quase vertical anterior ao 000; componentes esquerda/cima são sutis, mas não há inversão nem quadrante errado."
+    }
+  ],
+  "identity": {
+    "verdict": "pass",
+    "reason": "Mesmo mico-leão-dourado fofo em todas as linhas: juba laranja, face escura, proporções compactas, patas e cauda longa consistentes."
+  },
+  "math_motif": {
+    "verdict": "pass",
+    "reason": "O triângulo de Sierpiński turquesa, grande e contrastante na juba/ombro, permanece imediatamente reconhecível nas animações e direções."
+  },
+  "transparency": {
+    "verdict": "pass",
+    "reason": "Atlas RGBA v2 1536x2288 validado, sem chroma opaco, fringe ou resíduo RGB transparente; células não usadas estão vazias."
+  },
+  "continuity": {
+    "verdict": "pass_with_warnings",
+    "reason": "Não há corte, salto de baseline, escala incoerente ou buraco corporal visível. Outliers métricos em 157.5→180, 270→292.5 e 337.5→000 refletem mudanças naturais de pose; a última transição tem expansão frontal mais perceptível, mas aceitável."
+  },
+  "overall_reason": "O Micolume preserva identidade e motivo matemático claro, possui nove animações legíveis e uma volta direcional semanticamente correta com todos os cardinais aprovados. As ambiguidades restantes são intermediárias e sutis, sem falha visual grande."
+}

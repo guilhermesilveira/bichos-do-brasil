@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "Assets/FaunaPetsAccessory/sabiare",
+  "spritesheet": "Assets/FaunaPetsAccessory/sabiare/final/spritesheet-extended.webp",
+  "validation": "Assets/FaunaPetsAccessory/sabiare/final/validation-extended.json",
+  "chroma_despill": "Assets/FaunaPetsAccessory/sabiare/qa/chroma-despill-extended.json",
+  "contact_sheet": "Assets/FaunaPetsAccessory/sabiare/qa/contact-sheet-extended.png",
+  "direction_sheet": "Assets/FaunaPetsAccessory/sabiare/qa/look-directions.png",
+  "direction_semantics": "Assets/FaunaPetsAccessory/sabiare/qa/direction-semantics.json",
+  "blind_direction_validation": "Assets/FaunaPetsAccessory/sabiare/qa/direction-blind-validation.json",
+  "continuity": "Assets/FaunaPetsAccessory/sabiare/qa/look-continuity.json",
+  "final_visual_qa": "Assets/FaunaPetsAccessory/sabiare/qa/final-visual-qa.json",
+  "package": ".codex/pets/sabiare",
+  "spritesheet_sha256": "c652ac80b9698e592f0e3685d0747e9f023eaac02e0996f436b47ef9270d06e8"
+}
