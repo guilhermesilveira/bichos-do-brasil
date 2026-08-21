@@ -17,6 +17,7 @@ export default function CollectionClient({ userName, initialSnapshot, blockedPet
   const [ownedIds, setOwnedIds] = useState(initialSnapshot.ownedPetIds);
   const [isOpening, setIsOpening] = useState(false);
   const [choosingPetId, setChoosingPetId] = useState<string | null>(null);
+  const [activatingPetId, setActivatingPetId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [choiceMessage, setChoiceMessage] = useState<string | null>(null);
   const owned = useMemo(() => new Set(ownedIds), [ownedIds]);
@@ -54,11 +55,12 @@ export default function CollectionClient({ userName, initialSnapshot, blockedPet
     const payload = await response.json() as {
       booster?: BoosterView;
       alreadyOwned?: boolean;
-      downloadUrl?: string;
+      launchUrl?: string;
+      fallbackDownloadUrl?: string;
       error?: string;
     };
 
-    if (!response.ok || !payload.booster || !payload.downloadUrl) {
+    if (!response.ok || !payload.booster || !payload.launchUrl || !payload.fallbackDownloadUrl) {
       setError(payload.error ?? 'Não foi possível escolher esta carta.');
       setChoosingPetId(null);
       return;
@@ -72,7 +74,33 @@ export default function CollectionClient({ userName, initialSnapshot, blockedPet
         : `${pet.name} entrou para a sua coleção!`,
     );
     setChoosingPetId(null);
-    window.location.assign(payload.downloadUrl);
+    openActivation(pet, payload.launchUrl);
+  }
+
+  async function activatePet(pet: PetCard) {
+    setError(null);
+    setActivatingPetId(pet.id);
+
+    const response = await fetch('/api/activate/issue', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ petId: pet.id }),
+    });
+    const payload = await response.json() as { launchUrl?: string; error?: string };
+    if (!response.ok || !payload.launchUrl) {
+      setError(payload.error ?? 'Não foi possível abrir o aplicativo.');
+      setActivatingPetId(null);
+      return;
+    }
+
+    openActivation(pet, payload.launchUrl);
+  }
+
+  function openActivation(pet: PetCard, launchUrl: string) {
+    setActivatingPetId(pet.id);
+    setChoiceMessage(`Abrindo ${pet.name} no Bichos do Brasil… confirme a abertura se o macOS pedir.`);
+    window.location.assign(launchUrl);
+    window.setTimeout(() => setActivatingPetId(null), 1200);
   }
 
   return (
@@ -146,10 +174,15 @@ export default function CollectionClient({ userName, initialSnapshot, blockedPet
                   </div>
                   {!booster.chosenPetId ? (
                     <button type="button" onClick={() => chooseCard(pet)} disabled={Boolean(choosingPetId)}>
-                      {choosingPetId === pet.id ? 'Escolhendo…' : owned.has(pet.id) ? 'Escolher novamente' : 'Escolher e baixar'}
+                      {choosingPetId === pet.id ? 'Escolhendo…' : owned.has(pet.id) ? 'Escolher e ativar novamente' : 'Escolher e ativar'}
                     </button>
                   ) : chosen ? (
-                    <a href={`/download/${pet.id}`}>Baixar novamente ↓</a>
+                    <div className="pet-activation-actions">
+                      <button type="button" onClick={() => activatePet(pet)} disabled={activatingPetId === pet.id}>
+                        {activatingPetId === pet.id ? 'Abrindo…' : 'Abrir no Bichos do Brasil'}
+                      </button>
+                      <a href={`/download/${pet.id}`}>Baixar .bichinho</a>
+                    </div>
                   ) : (
                     <span className="card-locked">Não escolhida neste booster</span>
                   )}
@@ -167,7 +200,7 @@ export default function CollectionClient({ userName, initialSnapshot, blockedPet
       <section className="owned-section">
         <div className="owned-heading">
           <div><p className="eyebrow">Seu álbum</p><h2>Personagens disponíveis</h2></div>
-          <p>Baixe qualquer personagem que já é seu e abra o arquivo para ativá-lo no app.</p>
+          <p>Ative qualquer personagem diretamente no aplicativo. O arquivo .bichinho continua disponível como alternativa.</p>
         </div>
         <div className="owned-grid">
           {pets.map((pet) => {
@@ -177,7 +210,14 @@ export default function CollectionClient({ userName, initialSnapshot, blockedPet
                 <span className="album-rarity">{rarityLabels[pet.rarity]}</span>
                 <Image src={pet.image} width={220} height={220} alt={isOwned ? pet.name : 'Personagem ainda bloqueado'} />
                 <div><h3>{isOwned ? pet.name : '???'}</h3><p>{isOwned ? pet.topic : 'Ainda não encontrada'}</p></div>
-                {isOwned ? <a href={`/download/${pet.id}`}>Baixar e ativar ↓</a> : <span>Encontre em um booster</span>}
+                {isOwned ? (
+                  <div className="album-activation-actions">
+                    <button type="button" onClick={() => activatePet(pet)} disabled={activatingPetId === pet.id}>
+                      {activatingPetId === pet.id ? 'Abrindo…' : 'Ativar no aplicativo'}
+                    </button>
+                    <a href={`/download/${pet.id}`}>Baixar .bichinho</a>
+                  </div>
+                ) : <span>Encontre em um booster</span>}
               </article>
             );
           })}

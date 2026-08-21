@@ -59,3 +59,17 @@ export const userPets = sqliteTable(
   },
   (table) => [primaryKey({ columns: [table.userId, table.petId] })],
 );
+
+export const petActivationTokens = sqliteTable(
+  'pet_activation_tokens',
+  {
+    tokenHash: text('token_hash').primaryKey(),
+    userId: text('user_id').notNull(),
+    userEmail: text('user_email').notNull(),
+    petId: text('pet_id').notNull(),
+    createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
+    expiresAt: integer('expires_at', { mode: 'timestamp_ms' }).notNull(),
+    usedAt: integer('used_at', { mode: 'timestamp_ms' }),
+  },
+  (table) => [index('pet_activation_tokens_user_created_idx').on(table.userId, table.createdAt)],
+);

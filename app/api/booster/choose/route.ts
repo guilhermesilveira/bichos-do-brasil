@@ -1,5 +1,6 @@
 import { getChatGPTUser } from '@/app/chatgpt-auth';
 import { chooseBoosterCard, CollectionChoiceError } from '@/app/collection-store';
+import { issuePetActivation } from '@/app/pet-activation';
 
 export async function POST(request: Request) {
   const user = await getChatGPTUser();
@@ -12,9 +13,10 @@ export async function POST(request: Request) {
 
   try {
     const result = await chooseBoosterCard(user, body.boosterId, body.petId);
+    const activation = await issuePetActivation(user, body.petId);
     return Response.json({
       ...result,
-      downloadUrl: `/download/${encodeURIComponent(body.petId)}`,
+      ...activation,
     });
   } catch (error) {
     if (error instanceof CollectionChoiceError) {

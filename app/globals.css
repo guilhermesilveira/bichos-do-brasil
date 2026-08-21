@@ -450,6 +450,8 @@ h1 {
   text-decoration: none;
   cursor: pointer;
 }
+.pet-activation-actions { position: relative; z-index: 5; display: grid; gap: 8px; }
+.pet-activation-actions > a { color: var(--ink); font-size: 11px; font-weight: 800; text-align: center; }
 .trading-card button:disabled { cursor: wait; opacity: .72; }
 .trading-card.is-chosen { box-shadow: 0 0 0 5px var(--sun), 12px 14px 0 rgba(0,0,0,.32); }
 .trading-card.is-unavailable { filter: saturate(.25) brightness(.72); }
@@ -472,6 +474,10 @@ h1 {
 .album-card h3 { margin: 0; font-size: 25px; }
 .album-card p { margin: 7px 0 0; font-size: 12px; }
 .album-card > a, .album-card > span:last-child { margin: 0 17px 17px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--forest); font-size: 12px; font-weight: 900; text-decoration: none; }
+.album-activation-actions { display: grid; gap: 8px; margin: 0 17px 17px; padding-top: 13px; border-top: 1px solid var(--line); }
+.album-activation-actions button { min-height: 40px; border: 2px solid var(--ink); border-radius: 12px; color: white; background: var(--forest); font: inherit; font-size: 12px; font-weight: 900; cursor: pointer; }
+.album-activation-actions button:disabled { cursor: wait; opacity: .7; }
+.album-activation-actions a { color: var(--forest); font-size: 11px; font-weight: 800; text-align: center; text-decoration: none; }
 .album-card.is-locked { background: #e9e5d9; box-shadow: none; opacity: .68; }
 .album-card.is-locked img { filter: grayscale(1) brightness(.28); opacity: .45; }
 .history-list { display: grid; gap: 16px; margin-top: 32px; }

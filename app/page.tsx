@@ -112,7 +112,7 @@ export default async function Home() {
         <ol className="steps">
           <li><span>1</span><p><strong>Baixe e instale o aplicativo uma vez.</strong> Ele já começa com a Mobivara.</p></li>
           <li><span>2</span><p><strong>Abra um booster por dia.</strong> Ele sempre traz duas cartas comuns ou incomuns e uma rara.</p></li>
-          <li><span>3</span><p><strong>Escolha uma carta.</strong> Baixe o arquivo <code>.bichinho</code> e abra para ativar seu novo companheiro.</p></li>
+          <li><span>3</span><p><strong>Escolha uma carta.</strong> Confirme “Abrir Bichos do Brasil” e o aplicativo ativa seu novo companheiro. O arquivo <code>.bichinho</code> continua disponível como alternativa.</p></li>
         </ol>
       </section>
 
