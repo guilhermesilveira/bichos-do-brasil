@@ -1,5 +1,7 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import type { CSSProperties } from 'react';
+import { chatGPTSignInPath, chatGPTSignOutPath, getChatGPTUser } from '@/app/chatgpt-auth';
 
 const pets = [
   { id: 'mobivara', name: 'Mobivara', animal: 'Capivara', topic: 'Fita de Möbius', image: '/pets/mobivara.png', featured: true },
@@ -15,7 +17,11 @@ const pets = [
   { id: 'serelepe', name: 'Serelepe', animal: 'Caxinguelê', topic: 'Sequência de Fibonacci', image: '/pets/serelepe.png' },
 ];
 
-export default function Home() {
+export const dynamic = 'force-dynamic';
+
+export default async function Home() {
+  const user = await getChatGPTUser();
+
   return (
     <main>
       <header className="site-header">
@@ -23,7 +29,17 @@ export default function Home() {
           <span className="brand-mark" aria-hidden="true">∞</span>
           <span>Bichos do Brasil</span>
         </a>
-        <a className="header-link" href="#bichinhos">Conheça a turma</a>
+        <div className="header-actions">
+          <a className="header-link" href="#bichinhos">Conheça a turma</a>
+          {user ? (
+            <div className="account-actions">
+              <span className="account-email">{user.email}</span>
+              <a className="account-link" href={chatGPTSignOutPath('/')}>Sair</a>
+            </div>
+          ) : (
+            <a className="account-link" href={chatGPTSignInPath('/')}>Entrar</a>
+          )}
+        </div>
       </header>
 
       <section className="hero" id="inicio">
@@ -35,12 +51,15 @@ export default function Home() {
             corre até o mouse e faz companhia sem atrapalhar.
           </p>
           <div className="hero-actions">
-            <a className="button button-primary" href="/downloads/bichos-do-brasil-macos.zip" download>
-              Baixar o aplicativo
+            <Link className="button button-primary" href="/download/app" prefetch={false}>
+              {user ? 'Baixar o instalador' : 'Entrar para baixar'}
               <span aria-hidden="true">↓</span>
-            </a>
-            <span className="system-note">Beta para macOS 13+ em Macs Apple Silicon</span>
+            </Link>
+            <span className="system-note">Instalador para macOS 13+ em Macs Apple Silicon</span>
           </div>
+          <p className="login-note">
+            O site é público. O login com ChatGPT só é pedido no download para registrar quem baixou o aplicativo ou cada bichinho.
+          </p>
         </div>
 
         <div className="hero-art" aria-label="Mobivara, uma capivara com óculos de Möbius">
@@ -77,15 +96,15 @@ export default function Home() {
               <p className="pet-animal">{pet.animal}</p>
               <h3>{pet.name}</h3>
               <p className="math-topic"><span aria-hidden="true">∿</span> {pet.topic}</p>
-              <a
+              <Link
                 className="download-link"
-                href={`/bichinhos/${pet.id}.bichinho`}
-                download={`${pet.name}.bichinho`}
+                href={`/download/${pet.id}`}
+                prefetch={false}
                 aria-label={`Baixar o arquivo da ${pet.name}`}
               >
-                Escolher {pet.name}
+                {user ? `Escolher ${pet.name}` : `Entrar e escolher ${pet.name}`}
                 <span aria-hidden="true">↓</span>
-              </a>
+              </Link>
             </div>
           </article>
         ))}
@@ -97,7 +116,7 @@ export default function Home() {
           <h2>Um app. Toda a bicharada.</h2>
         </div>
         <ol className="steps">
-          <li><span>1</span><p><strong>Instale o aplicativo uma vez.</strong> Ele já começa com a Mobivara.</p></li>
+          <li><span>1</span><p><strong>Baixe e instale o aplicativo uma vez.</strong> Ele já começa com a Mobivara.</p></li>
           <li><span>2</span><p><strong>Baixe</strong> qualquer arquivo com a extensão <code>.bichinho</code>.</p></li>
           <li><span>3</span><p><strong>Abra o arquivo.</strong> O aplicativo troca imediatamente para o animal escolhido.</p></li>
         </ol>
