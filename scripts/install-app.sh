@@ -5,6 +5,8 @@ PROJECT_DIR="${0:A:h:h}"
 SOURCE_APP="$PROJECT_DIR/build/Bichos do Brasil.app"
 USER_APPS="$HOME/Applications"
 INSTALLED_APP="$USER_APPS/Bichos do Brasil.app"
+LEGACY_INSTALLED_APP="$USER_APPS/Capivara Möbius.app"
+LEGACY_BUNDLE_ID="br.com.guilhermesilveira.capivara-mobius"
 
 if (( $# != 0 )); then
   print -u2 "Uso: $0"
@@ -39,6 +41,12 @@ ditto "$SOURCE_APP" "$staged_app"
 codesign --verify --deep --strict "$staged_app"
 
 pkill -x CapivaraMobius 2>/dev/null || true
+if [[ -d "$LEGACY_INSTALLED_APP" ]]; then
+  legacy_bundle_id=$(plutil -extract CFBundleIdentifier raw "$LEGACY_INSTALLED_APP/Contents/Info.plist" 2>/dev/null || true)
+  if [[ "$legacy_bundle_id" == "$LEGACY_BUNDLE_ID" ]]; then
+    rm -R -- "$LEGACY_INSTALLED_APP"
+  fi
+fi
 if [[ -e "$INSTALLED_APP" ]]; then
   mv "$INSTALLED_APP" "$previous_app"
   had_previous=true

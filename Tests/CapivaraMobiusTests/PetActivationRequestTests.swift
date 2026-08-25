@@ -2,6 +2,38 @@ import Foundation
 import Testing
 @testable import CapivaraMobius
 
+struct PetApplicationIdentityTests {
+    private let currentPID: pid_t = 100
+
+    @Test func rejectsCurrentProcess() {
+        #expect(!PetApplicationIdentity.isCompetingPetApplication(
+            bundleIdentifier: PetApplicationIdentity.currentBundleIdentifier,
+            processIdentifier: currentPID,
+            currentProcessIdentifier: currentPID
+        ))
+    }
+
+    @Test(arguments: [
+        "br.com.guilhermesilveira.bichos-do-brasil",
+        "br.com.guilhermesilveira.capivara-mobius",
+    ])
+    func recognizesOtherPetProcesses(_ bundleIdentifier: String) {
+        #expect(PetApplicationIdentity.isCompetingPetApplication(
+            bundleIdentifier: bundleIdentifier,
+            processIdentifier: 101,
+            currentProcessIdentifier: currentPID
+        ))
+    }
+
+    @Test func ignoresUnrelatedApplications() {
+        #expect(!PetApplicationIdentity.isCompetingPetApplication(
+            bundleIdentifier: "com.apple.Finder",
+            processIdentifier: 101,
+            currentProcessIdentifier: currentPID
+        ))
+    }
+}
+
 struct PetActivationRequestTests {
     private let token = String(repeating: "A", count: 43)
 

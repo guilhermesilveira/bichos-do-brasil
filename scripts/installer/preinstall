@@ -7,22 +7,25 @@ if [[ -z "$console_user" || "$console_user" == "root" || "$console_user" == "log
 fi
 
 console_home=$(/usr/bin/dscl . -read "/Users/$console_user" NFSHomeDirectory 2>/dev/null | /usr/bin/awk '{print $2}')
-legacy_app="$console_home/Applications/Bichos do Brasil.app"
-system_app="/Applications/Bichos do Brasil.app"
+console_uid=$(/usr/bin/id -u "$console_user")
+current_bundle_id="br.com.guilhermesilveira.bichos-do-brasil"
+legacy_bundle_id="br.com.guilhermesilveira.capivara-mobius"
+
+/usr/bin/pkill -u "$console_uid" -x CapivaraMobius 2>/dev/null || true
 
 remove_matching_app() {
   local candidate="$1"
   [[ -d "$candidate" ]] || return 0
   local bundle_id
   bundle_id=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$candidate/Contents/Info.plist" 2>/dev/null || true)
-  if [[ "$bundle_id" == "br.com.guilhermesilveira.bichos-do-brasil" ]]; then
+  if [[ "$bundle_id" == "$current_bundle_id" || "$bundle_id" == "$legacy_bundle_id" ]]; then
     /bin/rm -R -- "$candidate"
   fi
 }
 
-if [[ "$legacy_app" != "$system_app" && -d "$legacy_app" ]]; then
-  remove_matching_app "$legacy_app"
-fi
+remove_matching_app "$console_home/Applications/Bichos do Brasil.app"
+remove_matching_app "$console_home/Applications/Capivara Möbius.app"
+remove_matching_app "/Applications/Capivara Möbius.app"
 
 for install_root in "$console_home"/Applications/.bichos-do-brasil-install.*; do
   [[ -d "$install_root" ]] || continue

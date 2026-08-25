@@ -3,6 +3,25 @@ import ImageIO
 import ServiceManagement
 import UniformTypeIdentifiers
 
+enum PetApplicationIdentity {
+    static let currentBundleIdentifier = "br.com.guilhermesilveira.bichos-do-brasil"
+    static let legacyBundleIdentifiers = ["br.com.guilhermesilveira.capivara-mobius"]
+
+    static func isCompetingPetApplication(
+        bundleIdentifier: String?,
+        processIdentifier: pid_t,
+        currentProcessIdentifier: pid_t
+    ) -> Bool {
+        guard processIdentifier != currentProcessIdentifier,
+              let bundleIdentifier else {
+            return false
+        }
+
+        return bundleIdentifier == currentBundleIdentifier ||
+            legacyBundleIdentifiers.contains(bundleIdentifier)
+    }
+}
+
 enum PetImportError: LocalizedError {
     case invalidFile
     case fileTooLarge
@@ -548,6 +567,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var pendingPetURLs: [URL] = []
     private var remoteDownloads: [UUID: RemotePetDownloader] = [:]
 
+    func applicationWillFinishLaunching(_ notification: Notification) {
+        terminateCompetingPetApplications()
+    }
+
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSApp.setActivationPolicy(.accessory)
         launchAtLogin.enableByDefaultIfNeeded()
@@ -570,6 +593,29 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     func applicationWillTerminate(_ notification: Notification) {
         petController?.stop()
+    }
+
+    private func terminateCompetingPetApplications() {
+        let currentProcessIdentifier = ProcessInfo.processInfo.processIdentifier
+        let bundleIdentifiers = [PetApplicationIdentity.currentBundleIdentifier] +
+            PetApplicationIdentity.legacyBundleIdentifiers
+
+        for bundleIdentifier in bundleIdentifiers {
+            for application in NSRunningApplication.runningApplications(
+                withBundleIdentifier: bundleIdentifier
+            ) where PetApplicationIdentity.isCompetingPetApplication(
+                bundleIdentifier: application.bundleIdentifier,
+                processIdentifier: application.processIdentifier,
+                currentProcessIdentifier: currentProcessIdentifier
+            ) {
+                application.terminate()
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+                    if !application.isTerminated {
+                        application.forceTerminate()
+                    }
+                }
+            }
+        }
     }
 
     func application(_ application: NSApplication, open urls: [URL]) {
