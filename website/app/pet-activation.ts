@@ -3,7 +3,7 @@ import type { ChatGPTUser } from '@/app/chatgpt-auth';
 import { getDownloadItem, type DownloadItem } from '@/app/download-catalog';
 import { userCanDownloadPet } from '@/app/collection-store';
 
-const siteOrigin = 'https://bichos-do-brasil.guilherme-silveira.chatgpt.site';
+const siteOrigin = 'https://bichosdobrasil.matesia.com.br';
 const tokenLifetimeMs = 5 * 60 * 1000;
 const auditRetentionMs = 7 * 24 * 60 * 60 * 1000;
 const maximumIssuesPerMinute = 20;

@@ -37,8 +37,12 @@ struct PetApplicationIdentityTests {
 struct PetActivationRequestTests {
     private let token = String(repeating: "A", count: 43)
 
-    @Test func acceptsCanonicalActivationURI() throws {
-        let packageURL = "https://bichos-do-brasil.guilherme-silveira.chatgpt.site/api/activate/\(token)"
+    @Test(arguments: [
+        "bichosdobrasil.matesia.com.br",
+        "bichos-do-brasil.guilherme-silveira.chatgpt.site",
+    ])
+    func acceptsCanonicalActivationURI(host: String) throws {
+        let packageURL = "https://\(host)/api/activate/\(token)"
         let encoded = packageURL.addingPercentEncoding(withAllowedCharacters: .alphanumerics)!
         let activationURL = URL(string: "bichosdobrasil://ativar?url=\(encoded)")!
 

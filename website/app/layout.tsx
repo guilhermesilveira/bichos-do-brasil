@@ -10,7 +10,7 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://bichos-do-brasil.guilherme-silveira.chatgpt.site'),
+  metadataBase: new URL('https://bichosdobrasil.matesia.com.br'),
   title: 'Bichos do Brasil — seu bichinho de tela',
   description: 'Bichinhos brasileiros, fofinhos e matemáticos que seguem o cursor no macOS.',
   openGraph: {

@@ -80,7 +80,10 @@ enum PetActivationError: LocalizedError {
 struct PetActivationRequest {
     static let scheme = "bichosdobrasil"
     static let command = "ativar"
-    static let allowedPackageHost = "bichos-do-brasil.guilherme-silveira.chatgpt.site"
+    static let allowedPackageHosts = Set([
+        "bichosdobrasil.matesia.com.br",
+        "bichos-do-brasil.guilherme-silveira.chatgpt.site",
+    ])
     static let allowedPackagePathPrefix = "/api/activate/"
 
     let packageURL: URL
@@ -117,7 +120,7 @@ struct PetActivationRequest {
         guard packageURL.scheme?.lowercased() == "https" else {
             throw PetActivationError.insecurePackageURL
         }
-        guard packageURL.host?.lowercased() == allowedPackageHost,
+        guard packageURL.host.map({ allowedPackageHosts.contains($0.lowercased()) }) == true,
               packageURL.user == nil,
               packageURL.password == nil,
               packageURL.port == nil,
@@ -417,7 +420,7 @@ final class LaunchAtLoginManager {
 @MainActor
 final class SettingsWindowController: NSWindowController, NSWindowDelegate {
     private static let collectionURL = URL(
-        string: "https://bichos-do-brasil.guilherme-silveira.chatgpt.site/minha-colecao"
+        string: "https://bichosdobrasil.matesia.com.br/minha-colecao"
     )!
     private let launchAtLogin: LaunchAtLoginManager
     private let launchCheckbox: NSButton
