@@ -1,11 +1,17 @@
+import { existsSync, readFileSync } from 'node:fs';
 import { sites } from '@openai/sites-vite-plugin';
 import tailwindcss from '@tailwindcss/postcss';
 import vinext from 'vinext';
 import { defineConfig } from 'vite';
-import hostingConfig from './.openai/hosting.json';
 
 const SITE_CREATOR_PLACEHOLDER_DATABASE_ID =
   '00000000-0000-4000-8000-000000000000';
+
+const hostingConfigPath = new URL('./.openai/hosting.json', import.meta.url);
+const hasHostingConfig = existsSync(hostingConfigPath);
+const hostingConfig: { d1?: string | null; r2?: string | null } = hasHostingConfig
+  ? JSON.parse(readFileSync(hostingConfigPath, 'utf8'))
+  : { d1: 'DB', r2: 'DOWNLOADS' };
 
 const { d1, r2 } = hostingConfig;
 
@@ -51,7 +57,7 @@ export default defineConfig(async () => {
       : undefined,
     plugins: [
       vinext(),
-      sites(),
+      ...(hasHostingConfig ? [sites()] : []),
       cloudflare({
         viteEnvironment: { name: 'rsc', childEnvironments: ['ssr'] },
         config: localBindingConfig,
